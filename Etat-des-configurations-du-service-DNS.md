@@ -1,0 +1,1 @@
+# Etat des configurations du service DNS
