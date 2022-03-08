@@ -3,8 +3,8 @@
 
 ### Service DNS 
 
- - [] Analyse DNS
- - [] Configuration DNS
- - [] Documentation DNS
- - [] Sécurité DNS
+ - [ ] Analyse DNS
+ - [ ] Configuration DNS
+ - [ ] Documentation DNS
+ - [ ] Sécurité DNS
  
