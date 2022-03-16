@@ -3,14 +3,19 @@ Lien DockerHub :
 
 ## Pour le mardi 22/03 :
 
+ - [ ] Analyse DNS (Robin)
+ - [ ] Début des configs DNS (Docker + domaine accessible --> glue record)
+ - [ ] donner Glue record aux profs (m1-1.ephec-ti.be + ip serveur)
+ - [ ] sécuriser vps 
+ - [ ] sécurité prototype (sécurité des vps, accès ssh, retirer root, créer user, acces clé privée vds, accès en général avc clé privée)
+
 ### Service DNS 
 
- - [x] Analyse DNS (2 étoiles) Robin
+ - [ ] Analyse DNS (2 étoiles) Robin
  - [ ] Configuration DNS (2 étoiles) Mickaël
  - [ ] Documentation DNS (2 étoiles) Mickaël
  - [ ] Sécurité DNS 
  
-## Pour plus tard
 
 ### Service Web
 
@@ -45,5 +50,5 @@ Lien DockerHub :
  - [ ] Analyse et schéma Prototype (3 étoiles) Mickaël
  - [ ] Configuration Prototype (2 étoiles) Robin
  - [ ] Documentation Prototype (2 étoiles) Robin
- - [ ] Sécurité Prototype
+ - [ ] Sécurité Prototype 
  - [ ] Monitoring (ex. de comp. avancée)
