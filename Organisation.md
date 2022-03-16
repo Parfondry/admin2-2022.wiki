@@ -3,45 +3,45 @@
 
 ### Service DNS 
 
- - [x] Analyse DNS
- - [ ] Configuration DNS
- - [ ] Documentation DNS
- - [ ] Sécurité DNS
+ - [x] Analyse DNS (2 étoiles) Robin
+ - [ ] Configuration DNS (2 étoiles) Mickaël
+ - [ ] Documentation DNS (2 étoiles) Mickaël
+ - [ ] Sécurité DNS 
  
 ## Pour plus tard
 
 ### Service Web
 
- - [ ] Analyse Web
- - [ ] Configuration Web
- - [ ] Documentation Web
+ - [ ] Analyse Web (3 étoiles) Robin
+ - [ ] Configuration Web (2 étoiles) Nathan
+ - [ ] Documentation Web (3 étoiles) Nathan
  - [ ] Sécurité Web
 
 ### Service Mail
 
- - [ ] Analyse Mail
- - [ ] Configuration Mail
- - [ ] Documentation Mail
+ - [ ] Analyse Mail (3 étoiles) Nathan
+ - [ ] Configuration Mail (3 étoiles) Robin
+ - [ ] Documentation Mail (3 étoiles) Robin
  - [ ] Sécurité Mail
 
 ### Service Internes
 
- - [ ] Analyse Internes
- - [ ] Configuration Internes
- - [ ] Documentation Internes
+ - [ ] Analyse Internes (2 étoiles) Nathan
+ - [ ] Configuration Internes (3 étoiles) Mickaël
+ - [ ] Documentation Internes (3 étoiles) Mickaël
  - [ ] Sécurité Internes
 
 ### Service VoIP
 
- - [ ] Analyse VoIP
- - [ ] Configuration VoIP
- - [ ] Documentation VoIP
+ - [ ] Analyse VoIP (2 étoiles) Mickaël
+ - [ ] Configuration VoIP (3 étoiles) Nathan
+ - [ ] Documentation VoIP (3 étoiles) Nathan
  - [ ] Sécurité VoIP
 
 ### Prototype
 
- - [ ] Analyse et schéma Prototype
- - [ ] Configuration Prototype
- - [ ] Documentation Prototype
+ - [ ] Analyse et schéma Prototype (3 étoiles) Mickaël
+ - [ ] Configuration Prototype (2 étoiles) Robin
+ - [ ] Documentation Prototype (2 étoiles) Robin
  - [ ] Sécurité Prototype
  - [ ] Monitoring (ex. de comp. avancée)
