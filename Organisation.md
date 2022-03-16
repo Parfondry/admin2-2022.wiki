@@ -7,7 +7,7 @@ Lien DockerHub :
  - [ ] Début des configs DNS (Docker + domaine accessible --> glue record)
  - [ ] donner Glue record aux profs (m1-1.ephec-ti.be + ip serveur)
  - [ ] sécuriser vps 
- - [ ] sécurité prototype (sécurité des vps, accès ssh, retirer root, créer user, acces clé privée vds, accès en général avc clé privée)
+ - [ ] base de la sécurité prototype (sécurité des vps, accès ssh, retirer root, créer user, acces clé privée vds, accès en général avc clé privée)
 
 ### Service DNS 
 
