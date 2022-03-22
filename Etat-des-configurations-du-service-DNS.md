@@ -18,8 +18,8 @@ Ce fichier contient l'ensemble des options de configuration du serveur DNS. C'es
 
 3. [named.conf.local] : 
 
-Ce fichier contient la configuration locale du serveur DNS, on y déclare les zones associées au domaine. Il permet aussi l'ajout ou les suppressions de zones pour l'instant, je n'ai que mon domaine "tl1-3.ephec-ti.be". `
+Ce fichier contient la configuration locale du serveur DNS, on y déclare les zones associées au domaine. Il permet aussi l'ajout ou les suppressions de zones pour l'instant, je n'ai que mon domaine "m1-1.ephec-ti.be". `
 
-4. [db.tl1-3.ephec-ti.be] : 
+4. [db.m1-1.ephec-ti.be] : 
 
-Mon fichier de zone contenant tous les enregistrements nécessaires pour le domaine "tl1-3.ephec-ti.be". .
+Mon fichier de zone contenant tous les enregistrements nécessaires pour le domaine "m1-1.ephec-ti.be". .
