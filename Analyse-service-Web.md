@@ -8,7 +8,7 @@ C'est pourquoi il faut un serveur web sécurisé hébergeant les deux sites et u
 
 # Identification et comparaison des solutions possibles
 
-## Solutions disponible
+## Solutions disponibles
 
 Pour la base de données, nous avons simplement besoin d'un serveur sur lequel MySql est installé et configuré avec les données nécessaires.
 
