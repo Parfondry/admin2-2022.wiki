@@ -20,7 +20,7 @@ Lien DockerHub :
 
 ### Service DNS 
 
- - [ ] Analyse DNS (2 étoiles) Robin
+ - [x] Analyse DNS (2 étoiles) Robin
  - [ ] Configuration DNS (2 étoiles) Mickaël
  - [ ] Documentation DNS (2 étoiles) Mickaël
  - [ ] Sécurité DNS 
@@ -28,7 +28,7 @@ Lien DockerHub :
 
 ### Service Web
 
- - [ ] Analyse Web (3 étoiles) Robin
+ - [x] Analyse Web (3 étoiles) Robin
  - [ ] Configuration Web (2 étoiles) Nathan
  - [ ] Documentation Web (3 étoiles) Nathan
  - [ ] Sécurité Web
