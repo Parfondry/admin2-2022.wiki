@@ -13,6 +13,8 @@ Lien DockerHub :
  - [ ] Finir schéma prototype
  - [ ] tout le monde finir ses 2 analyses
  - [ ] tout le monde doit avoir sécuriser son vps 
+ - [x] Analyse Web + DNS Robin
+ - [x] Configuration prototype
 
 ### Pendant le cours : 
  - [ ] schéma entreprise et logique
