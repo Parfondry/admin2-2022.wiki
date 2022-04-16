@@ -21,11 +21,15 @@
 
 ## Organisation du projet
 
-En dernières minutes, un étudiant s'est désisté. C'est pourquoi l'organisation et la répartition des dernières tâches fût assez compliquées. Etant donné que l'étudiant responsable du service VoIP et du Prototype s'est désisté, nous n'avons pas eu le temps de rattraper sa partie. Cependant, nous avons documenté au maximum la partie du prototype qui lui était dédiée.
+Nous avons décidé, en plus des cours pratiques qui ont lieux le mardi après-midi, de s'appeler 1 fois par semaine afin de 
+ - montrer son avancement aux autres membres de groupes
+ - de montrer sa motivation et son implication au sein du projet 
+ - de demander de l'aide si l'un d'entre nous rencontre des difficultés 
+ - et enfin de travailler en groupe.
 
 ## Méthode et développement
 
-Nous avons décidé d'utilisé une branche GitHub attribué pour chaque service.
+ - Nous avons décidé d'utilisé une branche GitHub, attribuée pour chaque service.
 
 <p align="center">
    <img size 40% src="https://github.com/Parfondry/admin2-2022/blob/main/Image_wiki/proto/developpement_methode_proto.png">
@@ -33,11 +37,11 @@ Nous avons décidé d'utilisé une branche GitHub attribué pour chaque service.
 
 ## Docker 
 
-L'outil Docker a pu être exploité dans presque tout les services. Le seul service qui n'a pas pu être mis en place avec Docker est le service mail.
+L'outil Docker sera exploité dans presque tout les services. Un des services ou la mise en place avec Docker sera compliqué est le service mail.
 
-Ils sont généralement tous lancé via la commande ```docker-compose up -d```. Nous utilisons également les images déposés sur DockerHub.
+Ils seront généralement tous lancé via la commande ```docker-compose up -d```. Nous utiliserons également des images déposées sur DockerHub.
 
-Ceci nous permet de déployer facilement nos services.
+Ceci nous permettra de facilement déployer nos services.
 
 ## Lien dockerHub
 
