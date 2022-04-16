@@ -17,7 +17,7 @@ Pour le serveur Web en lui même, plusieurs solutions s'offrent à nous dont voi
 * Nginx: Serveur Web le plus utilisé (33.2% selon w3techs en 2022 avec une tendance constante)
 * Apache: Deuxième serveur le plus utilisé (31.5% selon w3techs en 2022 mais avec une tendance à la hausse)
 
-Une autre solution est la création d'un serveur avec NodeJS qui permet de réaliser sois même le serveur avec du code JavaScript mais cela nous expose également à plus de possibilités d'erreur et de problèmes de performance pour des sites avec un grand nombre d'utilisateur. Cette solution est très utilisée en phase de développement mais en production la grande majorité des sites sont déployés sur des serveurs Apache ou Nginx.
+Une autre solution est la création d'un serveur avec NodeJS qui permet de réaliser sois même le serveur avec du code JavaScript mais cela nous expose également à plus de possibilités d'erreurs et de problèmes de performance pour des sites avec un grand nombre d'utilisateur. Cette solution est très utilisée en phase de développement mais en production la grande majorité des sites sont déployés sur des serveurs Apache ou Nginx.
 
 ## Choix et justification de la solution
 
