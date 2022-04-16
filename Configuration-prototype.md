@@ -28,7 +28,7 @@ En dernières minutes, un étudiant s'est désisté. C'est pourquoi l'organisati
 Nous avons décidé d'utilisé une branche GitHub attribué pour chaque service.
 
 <p align="center">
-   <img size 40% src="https://github.com/Parfondry/admin2-2022/blob/main/Image_wiki/developpement_methode_proto.png">
+   <img size 40% src="https://github.com/Parfondry/admin2-2022/blob/main/Image_wiki/proto/developpement_methode_proto.png">
 <p/>
 
 ## Docker 
