@@ -177,9 +177,9 @@ Lorsque un utilisateur voudra acceder à sa boite vocale, il devra simplement co
 ## Etapes de configuration 
 Pour le serveur VOIP : 
 
-- [X] Ajout du serveur VOIP dans le réseau externe
-- [X] installation des dépendances asterisk
-- [X] téléchargement et installation du logiciel asterisk
-- [X] Création et configuration des fichiers de bases : sip.conf , users.conf ,extensions.conf, voicemail.conf,rtp.conf
-- [X] Attributions d'un identifiant SIP à chaque poste
-- [X] Mise en liens de chaque département pour une communication interne
+- [] Ajout du serveur VOIP dans le réseau externe
+- [] installation des dépendances asterisk
+- [] téléchargement et installation du logiciel asterisk
+- [] Création et configuration des fichiers de bases : sip.conf , users.conf ,extensions.conf, voicemail.conf,rtp.conf
+- [] Attributions d'un identifiant SIP à chaque poste
+- [] Mise en liens de chaque département pour une communication interne
