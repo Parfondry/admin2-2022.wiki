@@ -52,3 +52,32 @@ Avantages
 
 Inconvénients
 * Difficile à personnaliser selon les besoins des utilisateurs
+
+## Pour le MDA
+1. procmail
+un utilitaire de traitement des e-mails, qui peut aider à filtrer les e-mails. Il peut trier le courrier entrant en fonction de l'expéditeur, de la ligne d'objet, de la longueur du message, des mots-clés du message, etc.
+
+2. dovecot
+un serveur de messagerie open source IMAP et POP3 pour les systèmes de type Linux / UNIX, il est axé autour de la sécurité.
+
+# Choix, descriptif précis et justification de la solution
+Pour le MTA, nous allons utiliser Postfix. Il possède une documentation détaillée, ce serveur de messagerie est orienté sécurité. Sa configuration est simple selon les paramètres du fichier de configuration. Il s'agit d'un serveur de messagerie multi-plateformes qui peut être installé sur la plupart des systèmes d'exploitations UNIX.
+
+Pour le MDA, nous allons utiliser Dovecot qui permet de mettre en place le service POP3 et IMAP. Il a été développé de façon a favoriser la sécurité. Il offre aux administrateurs de nombreux outils de migration des serveurs Uw-IMAP, Uw-POP3, Linuxconf, VIMAP, Courier IMAP et POP3
+
+# Eléments de configuration
+Pour MTA:
+
+* installer Postfix
+* configurer le service
+
+Pour DMA:
+
+* installer dovecot-imapd et dovecot-pop3d
+* configurer le service.
+
+Effectuer des tests d'envoi de mail:
+
+* intérieur vers intérieur
+* intérieur vers extérieur
+* extérieur vers intérieur
