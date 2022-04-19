@@ -14,10 +14,11 @@ L'entreprise a besoin :
 3. Powerdns serveur dns crée en 1999.
 
 # Comparatif
-|server DNS	|Authoritative	|Recursive	|Secondary mode	|DNSSEC	IPv6	|Software gratuit	|interface
-|bind	oui	|oui	|oui	|oui	|oui	|oui	|command line
-|Powerdns	|oui	|oui	|oui	|oui	|oui	|oui	|command line
-|dnsmasq	|partiel	|oui	|non	|oui	|oui	|oui	|command line
+| Server DNS | Authoritative | Recursive | Secondary mode | DNSSEC | IPV6 | Software gratuit | Interface    |
+|------------|---------------|-----------|----------------|--------|------|------------------|--------------|
+| dnsmasq    | partiel       | oui       | non            | oui    | oui  | oui              | command line |
+| bind       | oui           | oui       | oui            | oui    | oui  | oui              | command line |
+| powerdns   | oui           | oui       | oui            | oui    | oui  | oui              | command line |
 
 ### Résolveur et SOA
 
