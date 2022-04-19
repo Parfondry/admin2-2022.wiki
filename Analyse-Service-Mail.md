@@ -19,7 +19,7 @@ Les besoin de l'entreprise:
 ## Comparatif
 ### Le MTA
 1. Sendmail
-Un MTA généralement utilisé pour le routage des e-mails. Il prend en charge différents types de méthodes de transfert d'e-mails et de remise d'e-mails, dans lesquels SMTP (Simple Mail Transfer Protocol) est utilisé pour transporter des e-mails sur Internet. Certains des avantages et des inconvénients de Sendmail sont indiqués ci-dessous:
+Un MTA est souvent utilisé pour le routage des e-mails. Il prend en charge plusieurs types de méthodes de transfert d'e-mails et de remise d'e-mails, dans lesquels SMTP (Simple Mail Transfer Protocol) est utilisé pour transporter des e-mails sur Internet. Quelques avantages et inconvénients de Sendmail sont indiqués ci-dessous:
 
 Avantages
 * Portabilité
@@ -30,7 +30,7 @@ Inconvénients
 * Mécanisme de sécurité inadéquat
 
 2. Qmail
-un MTA pour linux et autres dérivés d'Unix. Il possède la même utilité que sendmail mais possède une architecture modulaire.
+un MTA pour linux et autres dérivés de Unix. Il possède la même utilité que sendmail mais possède une architecture modulaire.
 
 Avantages
 * Sécurité convenable (qmail possède une architecture modulaire composée de composant qui ne se font pas confiance entre eux.)
@@ -40,7 +40,7 @@ Inconvénients
 * Documentation limité
 
 3. Postfix
-Un MTA gratuit et open source le plus couramment utilisé pour décider des itinéraires et envoyer des e-mails. Il s'agit d'un serveur de messagerie multi-plateformes qui peut être installé sur la plupart des systèmes d'exploitation UNIX. Postfix se compose de nombreux programmes serveurs et clients, dans lesquels les programmes serveurs s'exécutent principalement dans le backend et les programmes clients sont appelés par l'administrateur système ou les programmes utilisateurs.
+Un MTA gratuit et open source le plus souvent utilisé pour décider des itinéraires et envoyer des e-mails. C'est un serveur de messagerie qui peut être installé sur la plupart des systèmes d'exploitation UNIX. Postfix se compose de nombreux programmes serveurs et clients, dans lesquels les programmes serveurs s'exécutent principalement dans le backend et les programmes clients sont appelés par l'administrateur système ou les programmes utilisateurs.
 
 Avantages
 * Serveur de messagerie orienté sécurité
