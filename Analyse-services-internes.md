@@ -61,7 +61,7 @@ Enfin, Apache est très bien sécurisé ce qui en fait aujourd'hui l'hébergeur 
 
 # Eléments de configuration
 ### Résolveur et SOA
-* modifier les fichiers du DNS
+ modifier les fichiers du DNS
  * ajouter un fichier db.local (fichier de la zone local)
  * ajouter un fichier named.conf.internal ( pour séparer l interne de l externe)
  * Intégrer le fichier named.conf.internal au fichier named.conf ( ajouter un include dans le fichier named.conf)
