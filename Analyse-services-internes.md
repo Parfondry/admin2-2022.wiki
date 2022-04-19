@@ -48,7 +48,7 @@ Avantages
 * Compatibilité avec le DNSSEC et IPv6.
 
 Inconvénients
-* la documentation est moyenne.
+* Documentation moyenne.
 
 # Choix, descriptif précis et justification de la solution
 
