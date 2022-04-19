@@ -7,3 +7,7 @@ Les besoin de l'entreprise:
 
 # Les différentes solutions possibles
 ## Description des solutions possibles
+### Le MTA (SMTP)
+1. sendmail Service SMTP open source créé en 1983
+2. qmail Service SMTP open source créé en 1998
+3. postfix Service SMTP open source créé en 1995
