@@ -8,4 +8,4 @@ Il nous semblait logique de séparer la DMZ du réseau interne car ils n'ont pas
 Nous avons indiqué dans le schéma nos trois VPS avec les différents containers qu'ils contiennent ainsi que leurs ports ouverts.
 ![schéma logique](https://i.goopics.net/ll3aq8.png)
 
-(Version non finale, de légères modifications sont a prévoir) 
+(Version non finale, des modifications sont a prévoir) 
