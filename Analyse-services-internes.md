@@ -13,6 +13,12 @@ L'entreprise a besoin :
 2. Dnsmasq serveur dns crée en 2001.
 3. Powerdns serveur dns crée en 1999.
 
+# Comparatif
+|server DNS	|Authoritative	|Recursive	|Secondary mode	|DNSSEC	IPv6	|Software gratuit	|interface
+|bind	oui	|oui	|oui	|oui	|oui	|oui	|command line
+|Powerdns	|oui	|oui	|oui	|oui	|oui	|oui	|command line
+|dnsmasq	|partiel	|oui	|non	|oui	|oui	|oui	|command line
+
 ### Résolveur et SOA
 
 Bind 9
