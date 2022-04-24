@@ -1,5 +1,7 @@
 ## Schéma entreprise
 
+![](https://github.com/Parfondry/admin2-2022/blob/main/Image_wiki/Sch%C3%A9ma%20entreprise/Blank%20diagram%20-%20Sch%C3%A9ma%20de%20l'entreprise.png?raw=true)
+
 
 ## Zone réseau interne:
 Notre réseau LAN est constituée de tous les postes utilisateurs des employés de WoodyToys ainsi que les différents téléphones VoIP.
