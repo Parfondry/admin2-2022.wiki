@@ -6,6 +6,6 @@ Il nous semblait logique de séparer la DMZ du réseau interne car ils n'ont pas
 
 # Schéma Logique de nos VPS
 Nous avons indiqué dans le schéma nos trois VPS avec les différents containers qu'ils contiennent ainsi que leurs ports ouverts.
-![schéma logique](https://i.goopics.net/ll3aq8.png)
+![schéma logique](https://github.com/Parfondry/admin2-2022/blob/main/Image_wiki/proto/Blank%20diagram%20-%20Sch%C3%A9ma%20du%20prototype.png)
 
 (Version non finale, des modifications sont a prévoir) 
