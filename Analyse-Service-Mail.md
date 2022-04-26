@@ -1,25 +1,25 @@
 # Besoins techniques
 
 Les besoin de l'entreprise:
-* Un service IMAP/POP3 pour recevoir les mails.
+* service IMAP/POP3 pour recevoir les mails.
 * Pouvoir envoyer des mails à l'intérieur et à l'extérieur du réseau.
-* Un service STMP pour l'envoie des mail.
+* service STMP pour l'envoie des mail.
 
 # Les différentes solutions possibles
 ## Description des solutions possibles
 ### Le MTA (SMTP)
-1. sendmail Service SMTP open source créé en 1983
-2. qmail Service SMTP open source créé en 1998
-3. postfix Service SMTP open source créé en 1995
+1. sendmail est un Service SMTP open source
+2. qmail est un Service SMTP open source
+3. postfix est un Service SMTP open source
 
 ### Le MDA (IMAP/POP)
-1. procmail créé en 1990 (service MDA)
-2. dovecot créé en 2002 (Service IMAP et POP incluant un MDA)
+1. procmail (service MDA)
+2. dovecot (Service IMAP et POP)
 
 ## Comparatif
 ### Le MTA
 1. Sendmail
-Un MTA est souvent utilisé pour le routage des e-mails. Il prend en charge plusieurs types de méthodes de transfert d'e-mails et de remise d'e-mails, dans lesquels SMTP (Simple Mail Transfer Protocol) est utilisé pour transporter des e-mails sur Internet. Quelques avantages et inconvénients de Sendmail sont indiqués ci-dessous:
+Un MTA est souvent utilisé pour le routage des e-mails. Il prend en charge plusieurs méthodes pour transférer les e-mails et les remettre, dans lesquels SMTP est utilisé pour envoyer des e-mails sur Internet. Certains avantages et inconvénients de Sendmail sont repris ci-dessous:
 
 Avantages
 * Portabilité
@@ -33,37 +33,37 @@ Inconvénients
 un MTA pour linux et autres dérivés de Unix. Il possède la même utilité que sendmail mais possède une architecture modulaire.
 
 Avantages
-* Sécurité convenable (qmail possède une architecture modulaire composée de composant qui ne se font pas confiance entre eux.)
+* Sécurité convenable
 * Compatible avec sendmail
 
 Inconvénients
-* Documentation limité
+* Peu de documentation
 
 3. Postfix
-Un MTA gratuit et open source le plus souvent utilisé pour décider des itinéraires et envoyer des e-mails. C'est un serveur de messagerie qui peut être installé sur la plupart des systèmes d'exploitation UNIX. Postfix se compose de nombreux programmes serveurs et clients, dans lesquels les programmes serveurs s'exécutent principalement dans le backend et les programmes clients sont appelés par l'administrateur système ou les programmes utilisateurs.
+Postfix est un MTA gratuit et open source souvent utilisé pour envoyer des e-mails. C'est un serveur de messagerie qui peut être installé sur beaucoup de systèmes d'exploitation UNIX.
+Postfix se compose de nombreux programmes serveurs et clients, dans lesquels les programmes serveurs s'exécutent principalement dans le backend et les programmes clients sont appelés par l'administrateur système ou les programmes utilisateurs.
 
 Avantages
-* Serveur de messagerie orienté sécurité
-* Fournit une documentation détaillée
-* Fonctionne bien dans les opérations de mise en file d'attente élevée
-* Fournit la compatibilité Sendmail
+* Serveur de messagerie axé sécurité
+* Documentation détaillée
+* Compatibilité Sendmail
 * Développement actif
-* Configuration est simple, selon les paramètres du fichier de configuration
+* Configuration assez simple
 
 Inconvénients
-* Difficile à personnaliser selon les besoins des utilisateurs
+* Difficile à personnaliser en fonction des besoins des utilisateurs
 
 ## Pour le MDA
 1. procmail
-un utilitaire de traitement des e-mails, qui peut aider à filtrer les e-mails. Il peut trier le courrier entrant en fonction de l'expéditeur, de la ligne d'objet, de la longueur du message, des mots-clés du message, etc.
+Outil de traitement des e-mails qui peut en partie filtrer les e-mails. Il peut trier le courrier en fonction de beaucoup d'éléments. (Objets, expéditeurs,...)
 
 2. dovecot
 un serveur de messagerie open source IMAP et POP3 pour les systèmes de type Linux / UNIX, il est axé autour de la sécurité.
 
 # Choix, descriptif précis et justification de la solution
-Pour le MTA, nous allons utiliser Postfix. Il possède une documentation détaillée, ce serveur de messagerie est orienté sécurité. Sa configuration est simple selon les paramètres du fichier de configuration. Il s'agit d'un serveur de messagerie multi-plateformes qui peut être installé sur la plupart des systèmes d'exploitations UNIX.
+Pour le MTA, nous allons utiliser Postfix. Il y a beaucoup de documentation détaillée, ce serveur de messagerie est axé sécurité. Sa configuration est simple. C'est un serveur de messagerie multi-plateformes qui peut être installé sur beaucoup de systèmes d'exploitations UNIX.
 
-Pour le MDA, nous allons utiliser Dovecot qui permet de mettre en place le service POP3 et IMAP. Il a été développé de façon a favoriser la sécurité. Il offre aux administrateurs de nombreux outils de migration des serveurs Uw-IMAP, Uw-POP3, Linuxconf, VIMAP, Courier IMAP et POP3
+Pour le MDA, nous allons utiliser Dovecot qui permet de mettre en place le service POP3 et IMAP. Il offre aux administrateurs de nombreux outils de migration des serveurs Uw-IMAP, Uw-POP3, Linuxconf, VIMAP, Courier IMAP et POP3
 
 # Eléments de configuration
 Pour MTA:
