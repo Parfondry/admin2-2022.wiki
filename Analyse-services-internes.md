@@ -44,27 +44,25 @@ Inconvénients
 Dnsmasq
 
 Avantages
-* Permet la mise en cache des requêtes DNS ce qui lui permet d’augmenter sa vitesse d’exécution.
+* Permet la mise en cache des requêtes DNS, augmente sa vitesse d’exécution.
 * Compatibilité avec le DNSSEC et IPv6.
 
 Inconvénients
-* Documentation moyenne.
+* Assez peu de documentation.
 
 # Choix, descriptif précis et justification de la solution
 
 ### Résolveur et SOA
-Nous avons décidé d'utiliser Bind 9 car il est compatible avec DNSSEC pour la sécurité et compatible avec l'adressage ipv6.
+Nous avons décidé d'utiliser Bind 9 car il est compatible avec DNSSEC pour la sécurité et compatible avec l'adressage ipv6. 
 
-Il est un des serveurs DNS les plus réputés et les plus utilisés. Il possède une documentation très complète. De plus, Bind9 permet de faire resolveur mais aussi SOA.
+Il est également l'un des serveurs DNS les plus souvent utilisés et possède une documentation très complète.  Bind9 permet aussi de faire resolver, SOA et offre beaucoup d'outils pour la gestion d'un name server.
 
-De plus Bind offre de nombreux outils permettant la gestion d'un name serveur. Sans oublier que Bind est l'un des seuls serveurs DNS qui couvre toutes les fonctionnalités DNS de base.
+Bind9 est également l'un des seuls servers DNS qui s'occupe de toutes les fonctionnalités de base.
 
 ### ERP
-Pour l'ERP, nous allons utiliser Apache. L'hébergeur web est parfait pour l'ERP. Apache permet de traiter du PHP. Apache est parfaitement adéquat pour la gestion du trafic sur le site de Woodytoys.
+Pour l'ERP, nous allons utiliser Apache. Il permet de traiter du PHP et est parfaitement adéquat pour la gestion du trafic du site de Woodytoys.
 
-Il fournira un hébergement stable, rapide d'accès et performant. Apache peut être configuré dynamiquement selon les besoins de Woodytoys.
-
-Enfin, Apache est très bien sécurisé ce qui en fait aujourd'hui l'hébergeur web le plus utilisé au monde.
+Il offre un hébergement stable, performant et rapide d'accès. Apache peut être configuré dynamiquement en fonction besoins de Woodytoys et est très bien sécurisé ce qui en fait pour l'instant l'un des hébergeur web le plus utilisé au monde.
 
 # Eléments de configuration
 ### Résolveur et SOA
