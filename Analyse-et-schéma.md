@@ -1,5 +1,5 @@
 # Répartition des services
-Il nous semblait logique de séparer la DMZ du réseau interne car ils n'ont pas le même besoin de sécurité ni d'accessibilité. La DMZ, qui contient le serveur web externe, le SOA externe, le VOIP et le mail, doit être accessible depuis l'extérieur du réseau de l'entreprise et doit donc avoir une grande sécurité. La zone interne est inaccessible de l'extérieur et doit se protéger que des attaques interne au réseau. Et cela nous permet d'être en adéquation avec ce que sera le réseau de l'entreprise.
+Nous avons décider de séparer la DMZ du réseau interne car les besoin de sécurité et d'accessibilité ne sont pas les mêmes. La DMZ, contient le serveur web externe, le SOA externe, le VOIP et le mail, doit être accessible depuis l'extérieur du réseau de l'entreprise et doit avoir une sécurité plus importante. La zone interne est inaccessible de l'extérieur et doit se protéger des attaques interne au réseau. Et cela nous permet d'être en adéquation avec ce que sera le réseau de l'entreprise.
 * VPS - Mickael : Réseau interne et postes utilisateurs. 
 * VPS - Robin : DMZ (VOIP et Mail)
 * VPS - Nathan : DMZ (DNS externe et serveur web)
