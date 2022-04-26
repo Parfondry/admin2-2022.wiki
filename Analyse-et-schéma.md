@@ -8,4 +8,5 @@ Il nous semblait logique de séparer la DMZ du réseau interne car ils n'ont pas
 Nous avons indiqué dans le schéma nos trois VPS avec les différents containers qu'ils contiennent ainsi que leurs ports ouverts.
 ![schéma logique](https://github.com/Parfondry/admin2-2022/blob/main/Image_wiki/proto/Blank%20diagram%20-%20Sch%C3%A9ma%20du%20prototype.png)
 
-(Version non finale, des modifications sont a prévoir) 
+
+En cas de fusion avec une autres entreprises, nous garderons la même structures en vérifiant que les serveurs actuelles possèdent les capacités nécessaires pour absorber la seconde entreprises. Dans le cas contraires, ils nous faudra déployer de nouveaux serveurs mais pour cela une analyse des coûts sera demandés.
