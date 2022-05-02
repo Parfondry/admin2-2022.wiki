@@ -1,10 +1,10 @@
 # Besoins techniques
 
-WoodyToys désire mettre à disposition un site web vitrine (www.woodytoys.be) présentant l'entreprise et un site de type b2b (b2b.woodytoys.be) pour que les professionnels puissent voir la liste des produits disponibles à la vente et passer éventuellement commande.
+WoodyToys souhaite mettre à disposition un site web vitrine (www.m1-1.ephec-ti.be) présentant l'entreprise et un site de type b2b (b2b.m1-1.ephec-ti.be) afin que les professionnels puissent voir la liste des produits disponibles à la vente et passer éventuellement commande.
 
-Pour ce faire, il faut mettre en place un serveur web permettant la publication d'un site web statique (html, css et js) et un site dynamique (html, css, js et un backend en php) permettant d'effectuer des requêtes sur une base de données (MySql).
+Pour cela il faut mettre en place un serveur web qui permet de publier d'un site web statique (html, css et js) et un site web dynamique (html, css, js et un backend en php) permettant d'effectuer des requêtes sur une base de données (MySql).
 
-C'est pourquoi il faut un serveur web sécurisé hébergeant les deux sites et un serveur de base de données hébergeant les données des produits mis en vente.
+C'est pourquoi il faut un serveur web sécurisé pour héberger les deux sites et d'un serveur de base de données pour héberger les données des produits à vendre. 
 
 # Identification et comparaison des solutions possibles
 
