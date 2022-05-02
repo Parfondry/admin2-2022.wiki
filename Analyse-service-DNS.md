@@ -2,19 +2,19 @@
 
 L’entreprise à besoin mettre en place différents services accessibles depuis un réseau externe:
 
-* Un site vitrine sur le domaine www.woodytoys.be
-* Un site pour professionnel sur le domaine b2b.woodytoys.be
+* Un site vitrine sur le domaine www.m1-1.ephec-ti.be (woodytoys)
+* Un site pour professionnel sur le domaine b2b.m1-1.ephec-ti.be (woodytoys)
 * Un accès au service mail
 * Un accès au service de voip
 
-Pour répondre à cela nous devons mettre en place un DNS externe (SOA) contenant tous les fichiers de zone nécessaires pour accéder aux sous domaines mentionnés.
+Pour répondre à cette question, nous devons mettre en place un DNS externe (SOA) qui contient tous les fichiers de zone nécessaires pour accéder aux sous-domaines mentionnés ci-dessus.
 
 # Identification et comparaison des solutions possibles
 
 ## Descriptif de la solution nécessaire
-Il existe énomément de solutions disponibles sur le marché pour mettre en place un serveur DNS.
+Il existe de nombreuses solutions sur le marché pour mettre en place des serveurs DNS.
 
-Techniquement, il faut pouvoir mettre en place un SOA (Start Of Authority) et un résolveur.
+Techniquement, quand on parle de serveur DNS, il faut pouvoir mettre en place un **SOA** (Start Of Authority) et un **résolveur**.
 
 Le DNS doit à minima pouvoir être installé sur un système d'exploitation de type Unix avec une préférence pour un support complet de toutes les platformes.
 
@@ -36,9 +36,9 @@ Enfin, une solution gratuite est souhaitable pour l'entreprise et indispensable 
 
 ## Choix et justification de la solution
 
-La solution choisie est Bind (open source sous license MPL 2.0) car il comprend toutes les fonctionnalités nécessaires et répond à l'ensemble des critères. D'autres solutions, comme CoreDNS, par exemple, offrent les fonctionnalités souhaitées mais celle ci sont souvent utilisées pour offrir une solution plus légère et facile à implémenter dans un petit réseau. En plus de répondre aux besoins mentionnés, Bind (Bind9) est le logiciel DNS le plus utilisé au monde ce qui permet d'accéder à une documentation importante à travers le site officiel et les forums de discussions sur le sujet. Les mises à jour sont régulières.
+La solution choisie est Bind (open source sous license MPL 2.0) car elle contient toutes les fonctionnalités nécessaires et respecte tous les critères. Par exemple, d'autres solutions telles que CoreDNS fournissent les fonctionnalités requises mais celle ci sont souvent utilisées pour offrir une solution plus légère et facile à implémenter dans un petit réseau. En plus de répondre aux besoins mentionnés ci-dessus, Bind (Bind9) est le logiciel DNS le plus utilisé au monde offrant un accès à une documentation importante via des sites officiels et des forums de discussion. De plus, les mises à jour y sont régulières.
 
-Le choix à été effectué dans le soucis d'offrir la solution la plus complète et capable de gérer un réseau de grande taille. En effet, la sociètè peut être ammenée à évoluer et il faut pouvoir continuer de fournir un service de qualiter et maintenable.
+Le choix a été fait de fournir la solution la plus complète capable de gérer de grands réseaux. En fait, la société peut avoir besoin d'évoluer et doit pouvoir continuer à fournir des services de haute qualité et durables.
 
 ## Eléments de configuration
 
