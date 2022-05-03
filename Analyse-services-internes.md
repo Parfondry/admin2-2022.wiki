@@ -1,10 +1,10 @@
 # Besoin techniques
 L'entreprise a besoin :
 
-* des postes utilisateurs
 * un serveur SOA (permet d'affirmer que le serveur interrogé est le serveur qui gère la zone demandée.)
 * un serveur ERP
 * un serveur résolveur (permet de faire des requêtes récursives)
+* une base de donnée SQL
 
 # Identification et comparaison des solutions possibles
 ## Descriptif des solutions possibles
