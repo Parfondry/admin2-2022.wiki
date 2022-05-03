@@ -64,13 +64,13 @@ Pour l'ERP, nous allons utiliser Apache. Il permet de traiter du PHP et est parf
 
 Il offre un hébergement stable, performant et rapide d'accès. Apache peut être configuré dynamiquement en fonction besoins de Woodytoys et est très bien sécurisé ce qui en fait pour l'instant l'un des hébergeur web le plus utilisé au monde.
 
-# Eléments de configuration
-### Résolveur et SOA
- modifier les fichiers du DNS
- * ajouter un fichier db.local (fichier de la zone local)
- * ajouter un fichier named.conf.internal ( pour séparer l interne de l externe)
- * Intégrer le fichier named.conf.internal au fichier named.conf ( ajouter un include dans le fichier named.conf)
+# Différents éléments de configuration
 ### ERP
  * ajouter les site dans le serveur web.
- * ajouter un virtual hosting sur le serveur web.
- * lier le site a la base de donnée.
+ * ajouter un virtual hosting pour le web.
+ * lier le site et la base de donnée.
+### Résolveur et SOA
+ modifier les fichiers du DNS
+ * ajouter un fichier db.local
+ * ajouter un fichier named.conf.internal
+ * Intégrer le fichier named.conf.internal au fichier named.conf
