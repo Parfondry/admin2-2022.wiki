@@ -189,6 +189,6 @@ Pour le serveur VOIP :
 
 ## Sources
 
-https://fr.wikipedia.org/wiki/Asterisk_(logiciel)
-https://fr.wikipedia.org/wiki/Mumble
-https://www.lemagit.fr/definition/Private-Branch-Exchange-PBX#:~:text=PBX%20et%20VoIP,et%20recevoir%20les%20appels%20t%C3%A9l%C3%A9phoniques.
+* https://fr.wikipedia.org/wiki/Asterisk_(logiciel)
+* https://fr.wikipedia.org/wiki/Mumble
+* https://www.lemagit.fr/definition/Private-Branch-Exchange-PBX#:~:text=PBX%20et%20VoIP,et%20recevoir%20les%20appels%20t%C3%A9l%C3%A9phoniques.
