@@ -39,12 +39,15 @@ Au niveau du service téléphonique, il nous faudra concevoir un nouveau plan d�
 
 # Identification et comparaison des solutions possibles
 ## Descriptif des solutions possibles
-* Asterisk : C'est un autocommutateur téléphonique privé (**PABX**) libre et propriétaire (publié sous double licence GPLv2 ou commerciale6) pour systèmes GNU/Linux. Il permet la messagerie vocale, les files d'attente, les agents d'appels, les musiques d'attente et les mises en garde d'appels, la distribution des appels. Il est possible également d'ajouter l'utilisation des conférences par le biais de l'installation de modules supplémentaires.
+* Asterisk : C'est un PABX (Private Automatic Branch EXchange), qui permet de communiquer dans le réseau interne de l'entreprise et vers l'extérieur via 
+ la VoIp. Asterisk fonctionne sous Linux. Et de plus, il permet l'ajout de diverses fonctionnalités via des modules externe.
 
-* Elastix : C'est un logiciel d'autocommutateur téléphonique privé (PBX) ou IPBX, basé sur le logiciel libre Asterisk basé sur le logiciel 3CX (en).
-Il propose une solution globale comprenant une distribution Debian, le logiciel IPBX 3CX et une interface web de gestion.
 
-* Mumble : C'est un logiciel libre de voix sur IP (VoIP), dont le principal usage est la communication. Mumble fonctionne sur Windows, Mac OS X, GNU/Linux, iOS et Android. Le serveur mumble peut potentiellement fonctionner sur tout système précédemment cité.
+* Elastix : C'est un PBX basé sur un logiciel plus ancien 3CX. Il propose de nombreuses fonctionnalités.
+Comme indiqué [ici](https://choisirpro.com/standard-telephonique/elastix) 
+
+* Mumble : C'est un logiciel libre de VoIP. Principalement utilisé pour communiquer, il est d'ailleurs beaucoup utilisé, comme teamspeak ou discord, dans les jeux vidéos pour faciliter les échanges entre joueurs. Mumble est compatible sous la plupart des systèmes d'exploitation.
+
 
 ## Comparatif
 
@@ -64,10 +67,10 @@ Il propose une solution globale comprenant une distribution Debian, le logiciel 
 <tbody>
 <tr>
 <td>A. Asterisk PBX</td>
-<td> Libre et propriétaire sous GPLv2 </td>
+<td> Libre et propriétaire </td>
 <td> SIP, H.323, IAX, MGCP, XMPP, google talk </td>
 <td> TLS, SRTP </td>
-<td> La capacité dépend du design du serveur. (augmentable avec rajout de serveurs) </td>
+<td> La capacité dépend du design du serveur. (augmentable) </td>
 <td> Documentation extrêmement riche  </td>
 <td>Linux, BSD, macOs, Solaris</td>
 
@@ -78,7 +81,7 @@ Il propose une solution globale comprenant une distribution Debian, le logiciel 
 <td> GPL (libre jusqu'à 2016, payant aujourd'hui </td>
 <td> Sip, IAX, H.323, XMPP </td>
 <td> TLS, SRTP </td>
-<td> La capacité dépend du design du serveur. (augmentable avec rajout de serveurs) </td>
+<td> La capacité dépend du design du serveur. (augmentable) </td>
 <td> Moyenne </td>
 <td>Linux</td>
 
@@ -183,3 +186,9 @@ Pour le serveur VOIP :
 - [] Création et configuration des fichiers de bases : sip.conf , users.conf ,extensions.conf, voicemail.conf,rtp.conf
 - [] Attributions d'un identifiant SIP à chaque poste
 - [] Mise en liens de chaque département pour une communication interne
+
+## Sources
+
+https://fr.wikipedia.org/wiki/Asterisk_(logiciel)
+https://fr.wikipedia.org/wiki/Mumble
+https://www.lemagit.fr/definition/Private-Branch-Exchange-PBX#:~:text=PBX%20et%20VoIP,et%20recevoir%20les%20appels%20t%C3%A9l%C3%A9phoniques.
