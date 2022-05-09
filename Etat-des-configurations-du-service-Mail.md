@@ -10,7 +10,9 @@ Le serveur ou se situe le service mail à bien été sécuriser :
 
 ## Ports ouvert
 
-Voici les ports qui on été débloquez afin de subvenir au besoin du service mail (Postfix/Dovecot)
+Tout les ports entrant sont bloquées par défaut via ```sudo ufw default deny incoming```
+
+Voici les ports qui on été débloqués afin de subvenir au besoin du service mail (Postfix/Dovecot)
 
 |<ins>Service</ins>|<ins>Logiciel</ins>|<ins>Protocole</ins>|<ins>Port</ins>|
 | ---------------- | ----------------- | ------------------ | ------------- |
