@@ -38,3 +38,26 @@ Ces derniers ont été ajoutés via la commande ```sudo ufw allow [PortNumber]/t
 |         _dmarc        |        IN          |        TXT        |     any                 |   DMARC                 | <ul><li>- [ ] </li></ul> |
 
 
+## Base de données MySQL
+
+Une base de données **mailserveur** a été créé avec 3 tables : 
+
+| Tables in mailserveur |
+| --------------------- |
+|    virtual_aliases    |
+|    virtual_domains    |
+|    virtual_users      |
+
+4 utilisateurs mails ont été crée : 
+
+* directeur@m1-1.ephec-ti.be
+* secretaire@m1-1.ephec-ti.be
+* atelier@m1-1.ephec-ti.be
+* robin@m1-1.ephec-ti.be
+
+Voici le service MySQL qui tourne sur le serveur : 
+
+<p align="center">
+   <img size 40% src="https://github.com/Parfondry/admin2-2022/blob/main/Image_wiki/mail/MySQL_Service.png">
+<p/>
+
