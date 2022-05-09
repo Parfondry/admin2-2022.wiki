@@ -24,6 +24,8 @@ Voici les ports qui on été débloqués afin de subvenir au besoin du service m
 |   IMAPS          |  Dovecot          |   TCP              |  993          |
 |  Submission      |  Postfix          |   TCP              |  587          |
 
+Ces derniers ont été ajoutés via la commande ```sudo ufw allow [PortNumber]/tcp```
+
 ## Configuration DNS
 
 |  <ins>Hostname</ins>  |  <ins>Class</ins>  |  <ins>Type</ins>  |    <ins>Priorité</ins>  |    <ins>Valeur</ins>    |          validé          |
