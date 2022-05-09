@@ -9,13 +9,13 @@ Les besoin de l'entreprise:
 ## Description des solutions possibles
 
 ### Le MDA (IMAP/POP)
-1. procmail (service MDA)
-2. dovecot (Service IMAP et POP)
+1. procmail est un service MDA utilisé pour filtrer les emails. Il permet de filtrer les spams, les expéditeurs, ... Il est très souvent utiliser dans les systèmes Unix
+2. dovecot est un service IPAM et POP3. Il est utilisé dans les systèmes Unix et sert à gérer la sécurité.
 
 ### Le MTA (SMTP)
-1. sendmail est un Service SMTP open source
-2. qmail est un Service SMTP open source
-3. postfix est un Service SMTP open source
+1. sendmail est un Service SMTP open source qui permet d'envoyer des emails. Il peut être utilisé en mode graphique ou en ligne de commande.
+2. qmail est un Service SMTP open source qui permet d'envoyer des emails. Il est souvent utilisé sur linux et d'autres systèmes Unix.
+3. postfix est un Service SMTP open source qui permet l'envoie d'emails. Postfix à été créé dans le but d'être plus simple à gérer et plus sécurisé que d'autres services existant comme sendmail.
 
 ## Comparatif
 ### Le MTA
