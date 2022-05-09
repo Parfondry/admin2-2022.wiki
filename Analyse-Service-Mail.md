@@ -7,14 +7,15 @@ Les besoin de l'entreprise:
 
 # Les différentes solutions possibles
 ## Description des solutions possibles
-### Le MTA (SMTP)
-1. sendmail est un Service SMTP open source
-2. qmail est un Service SMTP open source
-3. postfix est un Service SMTP open source
 
 ### Le MDA (IMAP/POP)
 1. procmail (service MDA)
 2. dovecot (Service IMAP et POP)
+
+### Le MTA (SMTP)
+1. sendmail est un Service SMTP open source
+2. qmail est un Service SMTP open source
+3. postfix est un Service SMTP open source
 
 ## Comparatif
 ### Le MTA
