@@ -4,17 +4,17 @@ L'entreprise a besoin :
 * un serveur SOA (permet d'affirmer que le serveur interrogé est le serveur qui gère la zone demandée.)
 * un serveur ERP
 * un serveur résolveur (permet de faire des requêtes récursives)
-* une base de donnée MySQL
+* une base de donnée MySQL (permettant de stocker les données relatives au site web)
 
 # Identification et comparaison des solutions possibles
 ## Descriptif des solutions possibles
 ### Résolveur et SOA
-1. Bind 9 serveur dns.
-2. Dnsmasq serveur dns.
-3. Powerdns serveur dns.
+1. Bind 9 est un serveur DNS. C'est le plus régulièrement utilisé sur les systèmes Unix et le plus documenté. C'est également l'un des meilleurs au niveau sécurité.
+2. Dnsmasq est un serveur qui permet de fournir différent services: DHCP, DNS, TFTP, ... et est compatible avec DNSSEC.
+3. Powerdns est un serveur DNS qui permet grâce à des bases de données MySQL de gérer différents noms de domaines. Il est compatible avec DNSSEC et les adresse IP V6.
 
 # Comparatif
-| Server DNS | Authoritative | Recursive | Secondary mode | DNSSEC | IPV6 | Software gratuit | Interface    |
+| Server DNS | Authoritative | Recursive | Secondary mode | DNSSEC | IPV6 | gratuit          | Interface    |
 |------------|---------------|-----------|----------------|--------|------|------------------|--------------|
 | dnsmasq    | partiel       | oui       | non            | oui    | oui  | oui              | command line |
 | bind       | oui           | oui       | oui            | oui    | oui  | oui              | command line |
