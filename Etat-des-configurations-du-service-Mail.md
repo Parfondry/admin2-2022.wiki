@@ -95,9 +95,9 @@ Voici le service MySQL qui tourne en local sur le serveur :
    <img size 40% src="https://github.com/Parfondry/admin2-2022/blob/main/Image_wiki/mail/Postfix_service.png">
 <p/>
 
-Le service postfix a été installé et configuré sur le VPS.
+* Le service postfix a été installé et configuré sur le VPS.
 
-Les fichiers de configurations sont disponibles dans Mail/Postfix et sont implémentés sur le vps. Le service postifx tourne sans Docker. Des tests ont déjà été réalisé pour l'envoi de mail.
+* Les fichiers de configurations sont disponibles dans Mail/Postfix et sont implémentés sur le vps. Le service postifx tourne sans Docker. Des tests ont déjà été réalisé pour l'envoi de mail.
 
 ## Configuration Dovecot : 
 
@@ -105,25 +105,24 @@ Les fichiers de configurations sont disponibles dans Mail/Postfix et sont implé
    <img size 40% src="https://github.com/Parfondry/admin2-2022/blob/main/Image_wiki/mail/Dovecot_service.png">
 <p/>
 
-Le service dovecot a été installé et configuré sur le VPS.
+* Le service dovecot a été installé et configuré sur le VPS.
 
-Les fichiers de configurations sont disponibles dans Mail/Dovecot et sont implémenté sur le vps. Le service dovecot tourne sans Docker. Des tests ont déjà été réalisés pour la réception de mail.
+* Les fichiers de configurations sont disponibles dans Mail/Dovecot et sont implémenté sur le vps. Le service dovecot tourne sans Docker. Des tests ont déjà été réalisés pour la réception de mail.
 
-echo "Email body text" | sudo mail -s "Email subject line" robincastermane@outlook.com -aFrom:directeur@m1-1.ephec-ti.be : 
-
-Mail reçu (Voir démo)
-
-J'ai également envoyé un mail depuis mon adresse outlook vers directeur@l2-7.ephec-ti.be :
+* echo "Email body text" | sudo mail -s "Email subject line" robincastermane@outlook.com -aFrom:directeur@m1-1.ephec-ti.be : 
 
 Mail reçu (Voir démo)
 
-Et enfin, j'ai envoyé un mail depuis directeur@m1-1.ephec-ti.be vers secretaire@m1-1.ephec-ti.be : 
+* J'ai également envoyé un mail depuis mon adresse outlook vers directeur@l2-7.ephec-ti.be :
 
 Mail reçu (Voir démo)
 
-Démonstration d'un envoie de mail vers mail-tester sans sécurité (dmarc, opendkim, spamassasion) :
+* Et enfin, j'ai envoyé un mail depuis directeur@m1-1.ephec-ti.be vers secretaire@m1-1.ephec-ti.be : 
 
- 
+Mail reçu (Voir démo)
+
+* Démonstration d'un envoie de mail vers mail-tester sans sécurité (dmarc, opendkim, spamassasion) :
+
 <p align="center">
    <img size 40% src="https://github.com/Parfondry/admin2-2022/blob/main/Image_wiki/mail/mail_tester.png">
 <p/>
