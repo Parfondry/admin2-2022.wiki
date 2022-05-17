@@ -39,8 +39,8 @@ Au niveau du service téléphonique, il nous faudra concevoir un nouveau plan d�
 
 # Identification et comparaison des solutions possibles
 ## Descriptif des solutions possibles
-* Asterisk : C'est un PABX (Private Automatic Branch EXchange), qui permet de communiquer dans le réseau interne de l'entreprise et vers l'extérieur via 
- la VoIp. Asterisk fonctionne sous Linux. Et de plus, il permet l'ajout de diverses fonctionnalités via des modules externe.
+* Asterisk : Un PABX (Private Automatic Branch EXchange), qui permet de communiquer dans le réseau interne de l'entreprise et vers l'extérieur via 
+ VoIp. Asterisk fonctionne sous Linux. Et de plus, il permet l'ajout de diverses fonctionnalités via des modules externe.
 
 
 * Elastix : C'est un PBX basé sur un logiciel plus ancien 3CX. Il propose de nombreuses fonctionnalités.
@@ -70,7 +70,7 @@ Comme indiqué [ici](https://choisirpro.com/standard-telephonique/elastix)
 <td> Libre et propriétaire </td>
 <td> SIP, H.323, IAX, MGCP, XMPP, google talk </td>
 <td> TLS, SRTP </td>
-<td> La capacité dépend du design du serveur. (augmentable) </td>
+<td> La capacité est variable selon les besoins. </td>
 <td> Documentation extrêmement riche  </td>
 <td>Linux, BSD, macOs, Solaris</td>
 
@@ -81,7 +81,7 @@ Comme indiqué [ici](https://choisirpro.com/standard-telephonique/elastix)
 <td> GPL (libre jusqu'à 2016, payant aujourd'hui </td>
 <td> Sip, IAX, H.323, XMPP </td>
 <td> TLS, SRTP </td>
-<td> La capacité dépend du design du serveur. (augmentable) </td>
+<td> La capacité est variable selon les besoins. </td>
 <td> Moyenne </td>
 <td>Linux</td>
 
@@ -105,7 +105,7 @@ Comme solution nous avons choisis Asterisk :
 
  * Logiciel libre donc gratuit. 
  * L'un des logiciels de VOIP le plus utilisés au monde.
- * Extensible par des scripts ou des modules en langage Perl, C, Python, PHP, et Ruby. 
+ * Extensible par des modules en langage Perl, C, Python, PHP, et Ruby. 
  * Documentation extrêmement riche.
  * Excellente stabilité.
 
