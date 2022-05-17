@@ -78,13 +78,13 @@ Voici le service MySQL qui tourne sur le serveur :
 ## Configuration Postfix : 
 
 <p align="center">
-   <img size 40% src="https://github.com/Parfondry/admin2-2022/blob/main/Image_wiki/mail/Postfix_Service.png">
+   <img size 40% src="https://github.com/Parfondry/admin2-2022/blob/main/Image_wiki/mail/Postfix_service.png">
 <p/>
 
 ## Configuration Dovecot : 
 
 <p align="center">
-   <img size 40% src="https://github.com/Parfondry/admin2-2022/blob/main/Image_wiki/mail/Dovecot_Service.png">
+   <img size 40% src="https://github.com/Parfondry/admin2-2022/blob/main/Image_wiki/mail/Dovecot_service.png">
 <p/>
 
 
