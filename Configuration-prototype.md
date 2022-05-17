@@ -52,3 +52,12 @@ Ceci nous permettra de facilement déployer nos services.
 *  [php](https://hub.docker.com/repository/docker/castermanerobin/admin_sys_reseaux_m1-1)
 *  [Poste utilisateur](https://hub.docker.com/repository/docker/castermanerobin/admin_sys_reseaux_m1-1)
 
+
+## Automatisation : 
+
+**Curl** sera utilisé afin d'installer les différents services. Ils seront dés lors installer en 4 étapes (par exemple avec le futur service DNS) : 
+* ```curl -o download.sh https://raw.githubusercontent.com/Parfondry/admin2-2022/main/DNS/download.sh```
+* ```chmod 777 download.sh```
+* ```./download.sh```
+* ```docker-compose up -d```
+
