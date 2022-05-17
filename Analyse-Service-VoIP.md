@@ -2,7 +2,7 @@
 
 Au niveau du service téléphonique, il nous faudra concevoir un nouveau plan d’adressage en téléphonie IP reprenant les besoins suivant :
 
-* L’entreprise doit être accessible en VoIP depuis Internet, afin que des clients puissent la contacter. L’adresse de contact est contact@woodytoys.be. Les appels doivent aboutir sur le poste de la secrétaire.
+* L’entreprise doit être accessible en VoIP via Internet, pour que les clients puissent la contacter. L’adresse de contact est contact@woodytoys.be. Les appels doivent aboutir sur le poste de la secrétaire.
 
 * Les employés de l’entreprise doivent pouvoir communiquer entre eux, à l’intérieur de l’entreprise, mais également depuis l’extérieur dans le cas des commerciaux qui sont souvent en déplacement. Les communications identifiées sont les suivantes : 
    *  Les ouvriers : Ils disposent d’un poste de téléphonie IP dans leur atelier et dans le hangar pour joindre les autres départements internes. 
