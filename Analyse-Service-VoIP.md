@@ -39,7 +39,7 @@ Au niveau du service téléphonique, il nous faudra concevoir un nouveau plan d�
 
 # Identification et comparaison des solutions possibles
 ## Descriptif des solutions possibles
-* Asterisk : Un PABX (Private Automatic Branch EXchange), qui permet de communiquer dans le réseau interne de l'entreprise et vers l'extérieur via 
+* Asterisk : Un PABX (Private Automatic Branch EXchange). Il permet de communiquer dans le réseau interne de l'entreprise et vers l'extérieur via 
  VoIp. Asterisk fonctionne sous Linux. Et de plus, il permet l'ajout de diverses fonctionnalités via des modules externe.
 
 
