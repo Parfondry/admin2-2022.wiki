@@ -27,6 +27,19 @@ Nous avons décidé, en plus des cours pratiques qui ont lieux le mardi après-m
  - de demander de l'aide si l'un d'entre nous rencontre des difficultés 
  - et enfin de travailler en groupe.
 
+### Bilan 1 au 26/04 
+
+Etat d'avancement lent mais présent. Analyse DNS, Web, schéma prototype et entreprise validés.
+
+### Bilan 2 au 17/05
+
+Etant d'avancement plus rapide. Analyse VoIp, Mail et service interne validés. Démo de la configuration DNS et Mail fonctionnel, il ne manque plus que les explications sur le wiki.
+
+<isn>Objectif pour le 27/05</isn>
+
+- Finir la config et la doc pour le Mail, le Web, le DNS et le prototype.
+- Finir la sécu pour le Mail, le DNS et le Web.
+
 ## Méthode et développement
 
  - Nous avons décidé d'utilisé une branche GitHub, attribuée pour chaque service.
@@ -45,31 +58,31 @@ Ceci nous permettra de facilement déployer nos services.
 
 ## Etat d'avancement et de fonctionnement du prototype
 
-<ins>Service DNS</ins> :
+<ins>Service DNS</ins> : (En cours de sécurisation)
 
 - [x] configuré 
 - [x] testé et fonctionnel
 - [ ] documentation
 
-<ins>Service Mail</ins> : 
+<ins>Service Mail</ins> : (En cours de sécurisation)
 
 - [x] configuré
 - [x] testé et fonctionnel
 - [ ] documentation
 
-<ins>Service Web</ins> : 
+<ins>Service Web</ins> : (En cours de configuration)
 
 - [x] configuré
 - [ ] testé et fonctionnel
 - [ ] documentation
 
-<ins>Service VoIP</ins> : 
+<ins>Service VoIP</ins> : (En cours de configuration)
 
 - [ ] configuré
 - [ ] testé et fonctionnel
 - [ ] documentation
 
-<ins>Service Interne</ins> : 
+<ins>Service Interne</ins> : (En cours de configuration)
 
 - [ ] configuré
 - [ ] testé et fonctionnel
