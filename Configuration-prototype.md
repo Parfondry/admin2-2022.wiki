@@ -37,8 +37,8 @@ Etant d'avancement plus rapide. Analyse VoIp, Mail et service interne validés. 
 
 <isn>Objectif pour le 27/05</isn>
 
-- Finir la config et la doc pour le Mail, le Web, le DNS et le prototype.
-- Finir la sécu pour le Mail, le DNS et le Web.
+- Finir la doc pour le Mail, le Web, le DNS et le prototype.
+- Finir la sécu pour le Mail, le DNS, le Web et le prototype.
 
 ## Méthode et développement
 
