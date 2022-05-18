@@ -1,5 +1,5 @@
 
-## Bonne pratique 
+## Bonnes pratiques
 
 * Dans la racine des fichiers de GitHub, chaque service contient son propre dossier. Il est important de trier et de correctement nommer les fichiers de configurations que l'on push sur GitHub.
 * Commenter ses configurations afin de permettre aux autres de les comprendre
@@ -42,6 +42,38 @@ L'outil Docker sera exploité dans presque tout les services. Un des services ou
 Ils seront généralement tous lancé via la commande ```docker-compose up -d```. Nous utiliserons également des images déposées sur DockerHub.
 
 Ceci nous permettra de facilement déployer nos services.
+
+## Etat d'avancement et de fonctionnement du prototype
+
+<ins>Service DNS</ins> :
+
+- [x] configuré 
+- [x] testé et fonctionnel
+- [ ] documentation
+
+<ins>Service Mail</ins> : 
+
+- [x] configuré
+- [x] testé et fonctionnel
+- [ ] documentation
+
+<ins>Service Web</ins> : 
+
+- [x] configuré
+- [ ] testé et fonctionnel
+- [ ] documentation
+
+<ins>Service VoIP</ins> : 
+
+- [ ] configuré
+- [ ] testé et fonctionnel
+- [ ] documentation
+
+<ins>Service Interne</ins> : 
+
+- [ ] configuré
+- [ ] testé et fonctionnel
+- [ ] documentation
 
 ## Lien dockerHub
 
