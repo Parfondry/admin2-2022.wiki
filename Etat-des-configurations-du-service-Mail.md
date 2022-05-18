@@ -67,7 +67,7 @@ Une base de données **mailserveur** a été créé avec 3 tables :
 |    virtual_users      |
 |    virtual_aliases    |
 
-> Les fichiers de configuration pour la base de données sont disponible dans le code /Mail/ddb
+> Les fichiers de configuration pour la base de données sont disponible dans le code /Mail/ddb [script ddb](https://github.com/Parfondry/admin2-2022/blob/mail/Mail/ddb/db-init.sql)
 
 1. La table virtual_domains permet de stocker le nom de domaine pour le service mail, dans notre cas ```m1-1.ephec-ti.be```
 2. La table virtual_users permet de stocker et donc de créer de nouveaux utilisateurs, voir ci-dessous.
