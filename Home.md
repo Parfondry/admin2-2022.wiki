@@ -10,7 +10,7 @@
 
 |               |      DNS           |   WEB            | Service internes    |  Mail           |     VoIP            |  Prototype      |
 | ------------- | -------------------| ---------------- | ------------------- | --------------- | ------------------- | --------------- |
-|   Analyse     |  **    Robin       |   ***  Robin     |  **     Nathan      |  ***   Nathan   |   **    Mickaël     |  ***    Mickaël |
+|   Analyse     |  **  Robin (validé)|*** Robin (validé)|**  Nathan (validé)  | *** Nathan (validé)|** Mickaël (validé)|  *** Mickaël (validé)|
 | Configuration |  **   Mickaël      |    **  Nathan    | ***     Mickaël     |  ***   Robin    |  ***    Nathan      |   **   Robin    |
 | Documentation |  **                |   ***            | ***                 |  ***            |   **                |   **            |
 |  Sécurisation |  **   Mickaël      |   ***  Nathan    |  **   Robin         |  ***   Robin    |   **    Nathan      |  ***   Mickaël  |
