@@ -83,6 +83,9 @@ Afin de mettre à jour le service Dovecot, entrez les commandes suivantes :
 
 ### MySQL 
 
+* mysql -u mailuser -p
+* use mailserver;
+
 <ins>Ajouter un autre domaine</ins> : 
 
 * Domaine de base : ```m1-1.ephec-ti.be```.
