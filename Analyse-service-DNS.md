@@ -1,3 +1,5 @@
+Responsable : Robin Castermane
+
 # Besoins techniques
 
 L’entreprise à besoin mettre en place différents services accessibles depuis un réseau externe:
