@@ -1,3 +1,5 @@
+Responsable : Robin Castermane
+
 # Besoins techniques
 
 WoodyToys souhaite mettre à disposition un site web vitrine (www.m1-1.ephec-ti.be) présentant l'entreprise et un site de type b2b (b2b.m1-1.ephec-ti.be) afin que les professionnels puissent voir la liste des produits disponibles à la vente et passer éventuellement commande.
