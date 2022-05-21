@@ -12,5 +12,5 @@
 | ------------- | -------------------| ---------------- | ------------------- | --------------- | ------------------- | --------------- |
 |   Analyse     |  **  Robin (validé)|*** Robin (validé)|**  Nathan (validé)  | *** Nathan (validé)|** Mickaël (validé)|  *** Mickaël (validé)|
 | Configuration |  **   Mickaël      |    **  Nathan    | ***     Mickaël     |  ***   Robin    |  ***    Nathan      |   **   Robin    |
-| Documentation |  **                |   ***            | ***                 |  ***            |   **                |   **            |
+| Documentation |  **   (Nathan)     |   ***  (Robin)   | ***    (Mickaël)    |  ***   (Nathan) |   **    (Mickaël)   |   **   (Robin)  |
 |  Sécurisation |  **   Mickaël      |   ***  Nathan    |  **   Robin         |  ***   Robin    |   **    Nathan      |  ***   Mickaël  |
