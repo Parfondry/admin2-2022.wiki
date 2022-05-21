@@ -64,11 +64,11 @@ Ceci nous permettra de facilement déployer nos services.
 - [x] testé et fonctionnel
 - [ ] documentation
 
-<ins>Service Mail</ins> : (En cours de sécurisation)
+<ins>Service Mail</ins> : (Fini au complet)
 
 - [x] configuré
 - [x] testé et fonctionnel
-- [ ] documentation
+- [x] documentation
 
 <ins>Service Web</ins> : (En cours de configuration)
 
