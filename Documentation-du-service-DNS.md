@@ -17,3 +17,5 @@ Une fois dans le fichier ```/etc/bind```, il vous suffit de voous rendre dans le
 * Puis redemarrer le services : `service named start` .
 
 ## Troubleshooting
+
+## Erreurs fréquentes 
