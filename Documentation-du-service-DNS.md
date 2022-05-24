@@ -7,7 +7,7 @@ Une fois dans le fichier ```/etc/bind```, il vous suffit de voous rendre dans le
 * Pour modifier la zone ou en rajouter, il suffit de se rendre dans le fichier : ```named.conf.local``` qui se trouvent dans ```/etc/bind/```.
 * Pour rajouter, supprimer ou modifier un ressource record cela se passe dans ce fichier : ```db.m1-1.ephec-ti.be.``` qui se trouvent dans ```/etc/bind/```.
 
-![fichier de zone ](https://github.com/Parfondry/admin2-2022/blob/main/DNS/m1-1.ephec-ti.be)
+[fichier de zone ](https://github.com/Parfondry/admin2-2022/blob/main/DNS/m1-1.ephec-ti.be)
 
 ## Mise à jour du ou des services
 
