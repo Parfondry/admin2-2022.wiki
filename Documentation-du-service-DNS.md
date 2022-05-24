@@ -26,7 +26,7 @@ On utilise la commande ```dig```
 Comme vous pouvez constater sur l'image ci-dessus la commande dig @localhost m1-1.ephec-ti.be. ou dig @adresse Vps m1-1.ephec-ti.be permet d'interroger le serveur afin d'obtenir une réponse qui ici est bien renvoyé.
 
 
-Si vous voulez toute les explications sur la configuration c'est [ICI]() .
+Si vous voulez toute les explications sur la configuration c'est [ICI](https://github.com/Parfondry/admin2-2022/wiki/Etat-des-configurations-du-service-DNS) .
 
 
 Source : https://wiki.debian.org/fr/Bind9
