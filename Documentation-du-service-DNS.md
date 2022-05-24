@@ -18,5 +18,46 @@ Une fois dans le fichier ```/etc/bind```, il vous suffit de voous rendre dans le
 * Puis redemarrer le services : `service named start` .
 
 ## Troubleshooting
+Pour interroger directement le serveur DNS de son choix et obtenir de nombreuses informations, en plus de la résolution de noms et la résolution inverse.
+On utilise la commande ```dig```
 
-## Erreurs fréquentes 
+![Image de la commande dig]()
+
+Comme vous pouvez constater sur l'image ci-dessus la commande dig @localhost m1-1.ephec-ti.be. ou dig @adresse Vps m1-1.ephec-ti.be permet d'interroger le serveur afin d'obtenir une réponse qui ici est bien renvoyé.
+
+
+Si vous voulez toute les explications sur la configuration c'est [ICI]() .
+
+
+Source : https://wiki.debian.org/fr/Bind9
+
+
+
+
+
+### LOGS
+
+* Pour avoir un aperçu de tous les messages, hormis les connexions des utilisateurs. Aller consulter le fichier ```var/log/syslog```.
+* Pour avoir un aperçu des échecs de connexion. Aller consulter le fichier ```var/log/faillog```
+* Pour avoir un aperçu des informations de connexion récente de tous les utilisateurs. Aller consulter le fichier ```var/log/lastlog```. Vous devez 
+  utiliser la commande ```lastlog``` pour afficher le contenu de ce fichier.
+* Pour avoir un aperçu des erreurs lors de la création d'un conteneur : ```docker logs conteneur``` .
+
+Commande : 
+* Pour voir "en direct" les logs (tail -f) ```tail -f /var/log/nom_fichier_log```
+* Rechercher un paquet en particulier ```grep -R "nom_du_paquet" /var/log/*```
+* Avoir les 20 dernières lignes d'un fichier log ```tail -n 20 /var/log/messages |less```
+
+
+## Erreurs fréquentes
+ 
+### Première erreur
+
+* Le fichier de zone étais mal configuré : 
+Solution : ```named-checkconf -z```
+
+### Deuxième erreur
+
+* Lors de la création du conteneur docker, nous souhaitons attribué  le port 53 pour bind. Malheureusement le port était déjà utiliser par un autre processus.
+
+* Solution : On utilise la commande ```netstat -tnaulp | grep :53``` pour savoir quel processus bloque( En mode root). Puis il suffit de désactiver le processus. Attention de ne pas kill le processus car cela peu engendrer des erreurs.
