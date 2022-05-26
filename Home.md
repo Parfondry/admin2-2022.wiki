@@ -10,7 +10,21 @@
 
 |               |      DNS           |   WEB            | Service internes    |  Mail           |     VoIP            |  Prototype      |
 | ------------- | -------------------| ---------------- | ------------------- | --------------- | ------------------- | --------------- |
-|   Analyse     |  **  Robin (validé)|*** Robin (validé)|**  Nathan (validé)  | *** Nathan (validé)|** Mickaël (validé)|  *** Mickaël (validé)|
+|   Analyse     |  **  Robin (validé)|*** Robin (validé)| **  Nathan (validé) | *** Nathan (validé)|** Mickaël (validé)|  *** Mickaël (validé)|
 | Configuration |  **   Mickaël      |    **  Nathan    | ***     Mickaël     |  ***   Robin    |  ***    Nathan      |   **   Robin    |
-| Documentation |  **   (Nathan)     |   ***  (Robin)   | ***    (Mickaël)    |  ***   (Nathan) |   **    (Mickaël)   |   **   (Robin)  |
+| Documentation |  **   Nathan       |   ***  (Robin)   | ***    Mickaël      |  ***   (Nathan) |   **    Mickaël     |   **   Robin    |
 |  Sécurisation |  **   Mickaël      |   ***  Nathan    |  **   Robin         |  ***   Robin    |   **    Nathan      |  ***   Mickaël  |
+
+Pour le 27 : 
+
+* Config : 
+   * mail
+   * dns
+   * (web)
+* Doc : 
+   * mail
+   * (web)
+   * dns
+* Sécu : 
+   * mail
+   * dns
