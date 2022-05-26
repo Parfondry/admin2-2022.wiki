@@ -2,7 +2,7 @@ Responsable : Robin Castermane
 
 # Besoins techniques
 
-WoodyToys souhaite mettre à disposition un site web vitrine (www.m1-1.ephec-ti.be) présentant l'entreprise et un site de type b2b (b2b.m1-1.ephec-ti.be) afin que les professionnels puissent voir la liste des produits disponibles à la vente et passer éventuellement commande.
+WoodyToys souhaite mettre à disposition un site web vitrine (www.m1-1.ephec-ti.be) présentant l'entreprise et un site de type b2b ([b2b.m1-1.ephec-ti.be](http://b2b.m1-1.ephec-ti.be/)) afin que les professionnels puissent voir la liste des produits disponibles à la vente et passer éventuellement commande.
 
 Pour cela il faut mettre en place un serveur web qui permet de publier d'un site web statique (html, css et js) et un site web dynamique (html, css, js et un backend en php) permettant d'effectuer des requêtes sur une base de données (MySql).
 
@@ -29,9 +29,9 @@ En effet, Nginx utilise moins de ressources pour répondre aux requêtes et cett
 
 ![Nginx vs Apache performance](https://github.com/Parfondry/admin2-2022/blob/main/Image_wiki/web/performance-impact-nginx-vs-apache.png)
 
-Cependant, en ce qui concerne la gestion des modules, Apache offre une gestion dynamique qui permet aux modules d’être installés après l’installation et le lancement du serveur alors que Nginx requiert que tous les modules soient en place avant l’installation du serveur.
+En ce qui concerne la gestion des modules, Apache offre une gestion dynamique qui permet aux modules d’être installés après l’installation et le lancement du serveur alors que Nginx requiert que tous les modules soient en place avant l’installation du serveur.
 
-Techniquement, pour le projet une solution comme Apache voire un serveur NodeJS est largement suffisante, nous avons décidé d’utiliser Apache pour offrir de bonnes performances en imaginant que la société WoodyToys gère un trafic constant.
+Même si techniquement pour le projet une solution comme Apache voire un serveur NodeJS aurait largement suffit, nous avons décidé d’utiliser Nginx pour offrir les meilleures performances possibles en imaginant que la société WoodyToys gère un trafic important qui pourrait encore croître.
 
 D’un point de vue popularité, les deux technologies sont autant présentes sur le marché l’une que l’autre.
 
@@ -39,7 +39,7 @@ D’un point de vue popularité, les deux technologies sont autant présentes su
 
 ## Eléments de configuration
 
-* installer Apache
+* installer Nginx
 * intégrer les fichiers des différents sites web
 * installer MySql sur un sevreur et y créé la base de données
 * sécuriser l'accès à la base de données (site et un admin)
