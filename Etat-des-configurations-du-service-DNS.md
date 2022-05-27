@@ -26,7 +26,7 @@ Mon fichier de zone contenant tous les enregistrements nécessaires pour le doma
 
 ### Etapes de configuration 
 
-1. Une fois bind installé, dans notre cas via un Dockerfile et non installé directement sur le vps, on build l'image avec notre Dockerfile puis on run un container de cette image. On a maintenant un container possédant bind et un configuration basique de DNS.
+1. Une fois bind installé, dans notre cas via un Dockerfile et non installé directement sur le vps, on build l'image avec notre Dockerfile puis on run un container de cette image. On a maintenant un container possédant bind et une configuration basique de DNS.
 
 Commandes utilisé : * `docker build - < Dockerfile`
                     * `docker run -tid -p [container-port]:[host-machine-port] --name [container-name] [image-name]`
