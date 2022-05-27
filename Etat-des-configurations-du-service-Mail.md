@@ -124,7 +124,7 @@ Mail reçu (Voir démo)
 * Démonstration d'un envoie de mail vers mail-tester sans sécurité (dmarc, opendkim, spamassasion) :
 
 <p align="center">
-   <img size 40% src="https://github.com/Parfondry/admin2-2022/blob/main/Image_wiki/mail/mail_tester.png">
+   <img size 40% src="https://github.com/Parfondry/admin2-2022/blob/main/Image_wiki/mail/Securite.png">
 <p/>
 
 
