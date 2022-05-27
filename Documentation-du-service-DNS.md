@@ -2,7 +2,7 @@
 
 ## Modification du service
 
-Une fois dans le fichier ```/etc/bind```, il vous suffit de voous rendre dans le fichier desiré, voir ici pour les spécifications, pour pouvoir modifier, supprimer et ajouter soit votre site web ou votre nouveau mail. 
+Une fois dans le fichier ```/etc/bind```, il vous suffit de vous rendre dans le fichier désiré, voire ici pour les spécifications, pour pouvoir modifier, supprimer et ajouter soit votre site web soit votre nouveau mail. 
 
 * Pour modifier la zone ou en rajouter, il suffit de se rendre dans le fichier : ```named.conf.local``` qui se trouvent dans ```/etc/bind/```.
 * Pour rajouter, supprimer ou modifier un ressource record cela se passe dans ce fichier : ```db.m1-1.ephec-ti.be.``` qui se trouvent dans ```/etc/bind/```.
@@ -12,10 +12,10 @@ Une fois dans le fichier ```/etc/bind```, il vous suffit de voous rendre dans le
 ## Mise à jour du ou des services
 
 ### Maj de Bind.
-* Pour mettre a jour bind, vous devez arrêter le service bind : `service named stop` .
-* Ensuite, vous devez vérifier si il exister une nouvelle version de bind : `apt-get update bind9`  .(compare les versions et télécharge si nouvelle)
+* Pour mettre à jour bind, vous devez arrêter le service bind : `service named stop` .
+* Ensuite, vous devez vérifier s'il existe une nouvelle version de bind : `apt-get update bind9`  .(compare les versions et télécharge si nouvelle)
 * Pour activer la mises à jour, il faut utiliser : `apt-get upgrade` .
-* Puis redemarrer le services : `service named start` .
+* Puis redémarrer le service : `service named start` .
 
 ## Troubleshooting
 Pour interroger directement le serveur DNS de son choix et obtenir de nombreuses informations, en plus de la résolution de noms et la résolution inverse.
@@ -53,11 +53,11 @@ Commande :
  
 ### Première erreur
 
-* Le fichier de zone étais mal configuré : 
+* Le fichier de zone était mal configuré : 
 Solution : ```named-checkconf -z```
 
 ### Deuxième erreur
 
-* Lors de la création du conteneur docker, nous souhaitons attribué  le port 53 pour bind. Malheureusement le port était déjà utiliser par un autre processus.
+* Lors de la création du conteneur docker, nous souhaitons attribuer  le port 53 pour bind. Malheureusement le port était déjà utilisé par un autre processus.
 
-* Solution : On utilise la commande ```netstat -tnaulp | grep :53``` pour savoir quel processus bloque( En mode root). Puis il suffit de désactiver le processus. Attention de ne pas kill le processus car cela peu engendrer des erreurs.
+* Solution : On utilise la commande ```netstat -tnaulp | grep :53``` pour savoir quel processus bloque( En mode root). Puis il suffit de désactiver le processus. Attention de ne pas kill le processus car cela peut engendrer des erreurs.
