@@ -22,7 +22,7 @@ Ce fichier contient la configuration locale du serveur DNS, on y déclare les zo
 
 4. [m1-1.ephec-ti.be] : 
 
-Mon fichier de zone contenant tous les enregistrements nécessaires pour le domaine "m1-1.ephec-ti.be". . [Example](https://github.com/Parfondry/admin2-2022/blob/main/DNS/m1-1.ephec-ti.be)
+Mon fichier de zone contenant tous les enregistrements nécessaires pour le domaine "m1-1.ephec-ti.be". . [Exemple](https://github.com/Parfondry/admin2-2022/blob/main/DNS/m1-1.ephec-ti.be)
 
 ### Etapes de configuration 
 
