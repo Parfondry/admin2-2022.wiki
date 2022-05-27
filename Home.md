@@ -21,13 +21,13 @@ Pour le 27 :
    * mail
    * dns
    * proto
-   * (web)
+   * web
 * Doc : 
    * mail
-   * (web)
-   * proto
+   * web
+   * (proto)
    * dns
 * Sécu : 
    * mail
    * dns
-   * proto
+   * (proto)
