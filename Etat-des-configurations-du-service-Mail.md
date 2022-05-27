@@ -47,8 +47,8 @@ Voici les ressources records nécessaire au bon fonctionnement du service mail
 | 3 |         pop           |        IN          |        CNAME      |     any                 |   mail                  | <ul><li>- [x] </li></ul> |
 | 3 |         imap          |        IN          |        CNAME      |     any                 |   mail                  | <ul><li>- [x] </li></ul> |
 | 4 |         @             |        IN          |        TXT        |     any                 |"v=spf1 a mx ip4:176.96.231.197 ~all"| <ul><li>- [x] </li></ul> |
-| 5 |      mail.domainkey   |        IN          |        TXT        |     any                 |   DKIM                  | <ul><li>- [ ] </li></ul> |
-| 6 |         _dmarc        |        IN          |        TXT        |     any                 |   DMARC                 | <ul><li>- [ ] </li></ul> |
+| 5 |      mail.domainkey   |        IN          |        TXT        |     any                 |   DKIM                  | <ul><li>- [x] </li></ul> |
+| 6 |         _dmarc        |        IN          |        TXT        |     any                 |   DMARC                 | <ul><li>- [x] </li></ul> |
 
 1. L'enregistrement MX permet de déterminer vers quel serveur un email doit être acheminé.
 2. le « mail   A » permet d'identifié l'adresse IP du serveur mail.
