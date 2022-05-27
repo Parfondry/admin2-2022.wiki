@@ -3,7 +3,8 @@
 ## Identification des risques
 
 * ### Le Spoofing
-Le Spoofing, ou l'usurpation en français, consiste pour le pirate à récupérer le numéro d'identification d'une requête DNS soit en écoutant sur le réseau, soit par une faille au niveau du server ou de son OS qui permettrait la prédiction des id. Une fois ce numéro récupéré il suffit au pirate d'envoyer une réponse au client avant celle du DNS pour que le client utilise l'IP du pirate.
+Le Spoofing, ou l'usurpation en français, a pour but de rediriger les visiteurs d'un site vers un site tier généralement malicieux. Le pirate utilise soit une faille au niveau du serveur soit une faiblesse du protocole DNS. Le but du pirate est de récupérer le numéro d'identification d'une requête DNS et ensuite utiliser ce numéro pour envoyer une réponse au client et rediriger le client vers son adresse ip.
+
 
 * ### Le cache poisoning
 Le cache poisoning, ou empoisonnement du cache, consiste à modifier les DNS records d'un serveur pour rediriger le trafic vers le site voulu par le pirate.
@@ -22,7 +23,7 @@ Cacher la version de Bind installée sur le serveur pour entraver la recherche d
 
 Tout d'abord, On configure Dnssec pour cela : <a href="https://www.digitalocean.com/community/tutorials/how-to-setup-dnssec-on-an-authoritative-bind-dns-server-2">Configurer Dnssec</a>.
 
-Ensuite, on rajouter la commande `allow-transfer { none; };` dans le fichier **named.conf.options**. Cette commande n'authorise pas le transfert des fichiers de zone.
+Ensuite, on modifie la commande `allow-transfer { none; };` dans le fichier **named.conf.options**. Cette commande n'autorise pas le transfert des fichiers de zone.
 
 Enfin, on ajoute `version "Unknown";` dans le fichier **named.conf.options** ce qui camouflera la version de Bind installée sur le serveur.
 
