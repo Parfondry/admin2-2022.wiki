@@ -22,7 +22,7 @@ Ce fichier contient la configuration locale du serveur DNS, on y déclare les zo
 
 4. [m1-1.ephec-ti.be] : 
 
-Mon fichier de zone contenant tous les enregistrements nécessaires pour le domaine "m1-1.ephec-ti.be". .
+Mon fichier de zone contenant tous les enregistrements nécessaires pour le domaine "m1-1.ephec-ti.be". . [Example](https://github.com/Parfondry/admin2-2022/blob/main/DNS/m1-1.ephec-ti.be)
 
 ### Etapes de configuration 
 
@@ -31,4 +31,4 @@ Mon fichier de zone contenant tous les enregistrements nécessaires pour le doma
 Commandes utilisé : * `docker build - < Dockerfile`
                     * `docker run -tid -p [container-port]:[host-machine-port] --name [container-name] [image-name]`
 
-2.Modification des différents fichiers présentés ci-dessus.
+2.Modification des différents fichiers présentés ci-dessus pour votre propre domaine.
