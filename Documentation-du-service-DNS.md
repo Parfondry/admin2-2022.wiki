@@ -21,7 +21,7 @@ Une fois dans le fichier ```/etc/bind```, il vous suffit de voous rendre dans le
 Pour interroger directement le serveur DNS de son choix et obtenir de nombreuses informations, en plus de la résolution de noms et la résolution inverse.
 On utilise la commande ```dig```
 
-![Image de la commande dig]()
+![Image de la commande dig](https://github.com/Parfondry/admin2-2022/blob/main/Image_wiki/screenshoot_dig.png)
 
 Comme vous pouvez constater sur l'image ci-dessus la commande dig @localhost m1-1.ephec-ti.be. ou dig @adresse Vps m1-1.ephec-ti.be permet d'interroger le serveur afin d'obtenir une réponse qui ici est bien renvoyé.
 
