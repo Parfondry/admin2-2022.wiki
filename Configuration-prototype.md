@@ -1,3 +1,4 @@
+Responsable : **Castermane Robin**
 
 # Conventions et bonnes pratiques pour le repository
 
