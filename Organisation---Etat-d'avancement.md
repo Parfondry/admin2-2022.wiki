@@ -38,9 +38,9 @@ Lien DockerHub :
 ### Service Mail
 
  - [x] Analyse Mail (3 étoiles) Nathan
- - [ ] Configuration Mail (3 étoiles) Robin
+ - [x] Configuration Mail (3 étoiles) Robin
  - [ ] Documentation Mail (3 étoiles) Robin
- - [ ] Sécurité Mail
+ - [x] Sécurité Mail
 
 ### Service Internes
 
@@ -59,7 +59,7 @@ Lien DockerHub :
 ### Prototype
 
  - [x] Analyse et schéma Prototype (3 étoiles) Mickaël
- - [ ] Configuration Prototype (2 étoiles) Robin
+ - [x] Configuration Prototype (2 étoiles) Robin
  - [ ] Documentation Prototype (2 étoiles) Robin
  - [ ] Sécurité Prototype 
  - [ ] Monitoring (ex. de comp. avancée)
