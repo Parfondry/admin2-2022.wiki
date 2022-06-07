@@ -141,3 +141,8 @@ Créer une image : ```docker build -t [image-name] ```.
 
 ### Construire le conteneur à partir de l'image précédente.
 
+Créer un container : ```docker run -tid -p [container-port]:[host-machine-port] --name [container-name] [image-name]```
+
+Exemple : ```docker run -dit -p 53:53 -p 53:53/udp --name bind bind:latest```
+
+Pour lancer le container : ```docker start <id_container>``` (les 2 premiers caractère de l'id suffise)
