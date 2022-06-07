@@ -17,6 +17,13 @@ L'attaque consiste a attaqués les résolveurs Dns pour saturés l'utilisation d
 
 
 ## Les contre-mesures
+
+### Cache poisoning
+
+* Restreindre les requêtes récursives (requêtes).
+* Stockez les enregistrements DNS uniquement associés aux noms de domaine.
+* Limitez les réponses aux requêtes DNS aux informations réellement associées au domaine.
+
 ### Mettre à jour Bind9 :
 
 * ```sudo apt-get update;```
@@ -47,3 +54,5 @@ Enfin, on ajoute `version "Unknown";` dans le fichier **named.conf.options** ce 
 Source principale : <a href="https://www.it-connect.fr/securiser-dns-bind9-serveur-unique%ef%bb%bf/">IT Connect</a><br>
 Comprendre le Dnssec : <a href="https://youtu.be/p4cehmHRUmw">Video Dnssec</a><br>
 Configurer Dnssec : <a href="https://www.digitalocean.com/community/tutorials/how-to-setup-dnssec-on-an-authoritative-bind-dns-server-2">Tuto</a>
+
+https://www.informatique-mania.com/securite/les-principaux-types-dattaques-dns-et-comment-les-empecherslug/
