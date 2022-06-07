@@ -5,9 +5,50 @@
 Une fois dans le fichier ```/etc/bind```, il vous suffit de vous rendre dans le fichier désiré, voire ici pour les spécifications, pour pouvoir modifier, supprimer et ajouter soit votre site web soit votre nouveau mail. 
 
 * Pour modifier la zone ou en rajouter, il suffit de se rendre dans le fichier : ```named.conf.local``` qui se trouvent dans ```/etc/bind/```.
+  * Pour rajouter une zone, il suffit de copier la structure de l'exemple ci-dessus en changeant le nom de la zone (ici m1-1.ephec-ti.be)
+```
+zone "m1-1.ephec-ti.be" {
+	type master;
+
+	file "/etc/bind/db.m1-1.ephec-ti.be";
+};
+```
+
 * Pour rajouter, supprimer ou modifier un ressource record cela se passe dans ce fichier : ```db.m1-1.ephec-ti.be.``` qui se trouvent dans ```/etc/bind/```.
 
-[fichier de zone ](https://github.com/Parfondry/admin2-2022/blob/main/DNS/m1-1.ephec-ti.be)
+```
+$ORIGIN m1-1.ephec-ti.be.
+$TTL    604800
+@       IN      SOA     ns.m1-1.ephec-ti.be. admin.m1-1.ephec-ti.be. (
+                     2006020201 ; Serial
+                         43200 ; Refresh
+                          7200 ; Retry
+                        2419200 ; Expire
+                         86400); Negative Cache TTL
+;
+
+; name servers - NS record
+@				IN	NS			ns.m1-1.ephec-ti.be.
+@				IN	MX	10		mail.m1-1.ephec-ti.be.
+
+; name servers - A record
+@				  IN	A	[ip]
+ns				  IN	A	[ip]
+
+
+; mail server
+mail				IN	A	[ip]
+smtp				IN	CNAME	mail
+pop				IN	CNAME	mail
+imap				IN	CNAME	mail
+```
+
+* ```$ORIGIN m1-1.ephec-ti.be.``` : permet de configurer l'origine de la zone
+* ```@ IN NS ns.m1-1.ephec-ti.be.``` : Permet de définir le ns de la zone
+* ```@ IN A [ip server]```  : Permet de configurer l'ip de l'origine de la zone
+* ```ns IN A [ip server]``` : Permet de configurer l'ip du ns de la zone
+
+ 
 
 ## Mise à jour du ou des services
 
