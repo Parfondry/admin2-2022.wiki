@@ -13,11 +13,18 @@ Le cache poisoning, ou empoisonnement du cache, consiste à modifier les DNS rec
 Le déni de service consiste à inonder un serveur DNS de requête pour le rendre inaccessible aux clients.
 
 ## Les contre-mesures
-Configurer Dnssec pour que si le pirate répond à la place du serveur DNS le client se rendra compte de la situation grâce à la clef Dnssec.
+### Mettre à jour Bind9 :
 
-Désactiver le transfert de zone si on ne dispose que d'un serveur DNS pour éviter l'envoi des fichiers de zones à un autre serveur.
+* ```sudo apt-get update;```
+* ```sudo apt-get upgrade -y;```
+* ```sudo apt-get install bind9 bind9-doc dnsutils;```
 
-Cacher la version de Bind installée sur le serveur pour entraver la recherche de faille.
+### Dnssec
+* Configurer Dnssec pour que si le pirate répond à la place du serveur DNS le client se rendra compte de la situation grâce à la clef Dnssec.
+
+* Désactiver le transfert de zone si on ne dispose que d'un serveur DNS pour éviter l'envoi des fichiers de zones à un autre serveur.
+
+* Cacher la version de Bind installée sur le serveur pour entraver la recherche de faille.
 
 ## Les configurations des contre-mesures
 
