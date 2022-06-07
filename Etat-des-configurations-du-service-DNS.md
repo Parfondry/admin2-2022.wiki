@@ -1,9 +1,6 @@
 # Etat des configurations du service DNS
 
 
-### Installation pour notre serveur DNS : 
-
-
 ### Fichier de configuration : 
 
 La configuration de notre serveur DNS est divisé en 4 fichiers : 
@@ -24,17 +21,11 @@ Ce fichier contient la configuration locale du serveur DNS, on y déclare les zo
 
 Mon fichier de zone contenant tous les enregistrements nécessaires pour le domaine "m1-1.ephec-ti.be". . [Exemple](https://github.com/Parfondry/admin2-2022/blob/main/DNS/m1-1.ephec-ti.be)
 
-### Etapes de configuration 
-
-1. Une fois bind installé, dans notre cas via un Dockerfile et non installé directement sur le vps, on build l'image avec notre Dockerfile puis on run un container de cette image. On a maintenant un container possédant bind et une configuration basique de DNS.
-
-2.Modification des différents fichiers présentés ci-dessus pour votre propre domaine.
-
 # Etat de fonctionnement
 
 ### Votre fichier named.conf 
 
-* Définition des différents fichiers utilisés. ( nous avons choisis de diviser en plusieurs fichiers)
+* Définition des différents fichiers utilisés. ( nous avons choisi de diviser en plusieurs fichiers)
 
 ```
 include "/etc/bind/named.conf.options";
@@ -43,7 +34,7 @@ include "/etc/bind/named.conf.local";
 ### Votre fichier named.conf.local
 
 * Pour rajouter votre zone. 
-  * Example avec la zone m1-1.ephec-ti.be
+  * Exemple avec la zone m1-1.ephec-ti.be
 ```
 //
 // Do any local configuration here
@@ -108,7 +99,7 @@ options {
 ### Création de notre fichier de zone. 
 
 * Pour cela, faites la commande ```cp [options] db.local db.<votre_zone> ```
-* Une fois le fichier copié (si il n'existe pas, il sera crée automatiquement), édité le. 
+* Une fois le fichier copié (s'il n'existe pas, il sera créé automatiquement), édité le. 
 * Modifier le  m1-3.ephec-ti.be par <votre_domain_name>
 ```
 $ ORIGIN m1-1.ephec-ti.be.
@@ -145,4 +136,4 @@ mail			IN	A	<ip mail server>          #remplacer par l'ip de votre mail server
 
 * Exemple : ```docker run -dit -p 53:53 -p 53:53/udp --name bind bind:latest```
 
-* Pour lancer le container : ```docker start <id_container>``` (les 2 premiers caractère de l'id suffise)
+* Pour lancer le container : ```docker start <id_container>``` (Les 2 premiers caractères de l'id suffisent)
