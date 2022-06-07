@@ -137,12 +137,12 @@ mail			IN	A	<ip mail server>          #remplacer par l'ip de votre mail server
 ```
 ### Construire l'image à partir du Dockerfile.
 
-Créer une image : ```docker build -t [image-name] ```.
+* Créer une image : ```docker build -t [image-name] ```.
 
 ### Construire le conteneur à partir de l'image précédente.
 
-Créer un container : ```docker run -tid -p [container-port]:[host-machine-port] --name [container-name] [image-name]```
+* Créer un container : ```docker run -tid -p [container-port]:[host-machine-port] --name [container-name] [image-name]```
 
-Exemple : ```docker run -dit -p 53:53 -p 53:53/udp --name bind bind:latest```
+* Exemple : ```docker run -dit -p 53:53 -p 53:53/udp --name bind bind:latest```
 
-Pour lancer le container : ```docker start <id_container>``` (les 2 premiers caractère de l'id suffise)
+* Pour lancer le container : ```docker start <id_container>``` (les 2 premiers caractère de l'id suffise)
