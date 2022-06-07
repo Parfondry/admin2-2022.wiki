@@ -12,6 +12,10 @@ Le cache poisoning, ou empoisonnement du cache, consiste à modifier les DNS rec
 * ### Denial of Service (DoS)
 Le déni de service consiste à inonder un serveur DNS de requête pour le rendre inaccessible aux clients.
 
+* ### Attaque de domaine fantôme
+L'attaque consiste a attaqués les résolveurs Dns pour saturés l'utilisation de leurs ressources car les résolveurs tentent de résoudre ces domaines fantômes. Mais il est impossible les résoudre. Le but du pirate est, grâce à la saturation, de causer des défaillances dans les services dns. 
+
+
 ## Les contre-mesures
 ### Mettre à jour Bind9 :
 
@@ -25,6 +29,11 @@ Le déni de service consiste à inonder un serveur DNS de requête pour le rendr
 * Désactiver le transfert de zone si on ne dispose que d'un serveur DNS pour éviter l'envoi des fichiers de zones à un autre serveur.
 
 * Cacher la version de Bind installée sur le serveur pour entraver la recherche de faille.
+
+### Domaines fantômes 
+
+* Augmenter le nombre de clients récursifs
+* Restreindre les requêtes récursives pour chaque serveur, en plus de restreindre les requêtes ( requêtes ) par zone.
 
 ## Les configurations des contre-mesures
 
