@@ -81,4 +81,33 @@ zone “m1-1.ephec-ti.be.” {
 6. Redemarrer BIND :
 * systemctl restart bind9.service
 
+<ins> Resolver </ins>
+
+* Limiter l'accès de ce services aux IPs de l'entreprise
+* Aller dans le fichier ```named.conf.options```
+* Ajouter les lignes suivantes :
+```allow-query {
+		176.96.1.0/24; // Direction
+		176.96.2.0/24; // Atelier
+		176.96.3.0/24; // Administration
+};
+```
+
+<ins>Web interne</ins>
+
+* Uniquement accessible en https
+
+HTTPS utilise un protocoles pour l'authentification et le cryptage. Il s'agit de SSL/TL
+
+<ins>Serveur de fichier</ins>
+
+* Contrôler l'accès des fichiers : modifier les permissions sur les fichiers, cela définit quel droit a un utilisateur sur un dossier/fichier particulier. Ces dernières sont implémentées dans ```/etc/samba/smb.conf```.
+
+<ins>Contre-mesures générales</ins>
+
+* Fail2Ban [voir sécurité prototype](https://github.com/Parfondry/admin2-2022/wiki/S%C3%A9curisation-Prototype#fail2ban)
+   * Pour bannir les adresses qui tentes des attaques de force brut
+* FireWall/UFW [voir sécurité prototype](https://github.com/Parfondry/admin2-2022/wiki/S%C3%A9curisation-Prototype#ufw)
+  * Fermer les ports
+
 ## Identification des risques résiduels (non-couverts par des contre-mesures)
