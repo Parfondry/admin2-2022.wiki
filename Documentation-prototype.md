@@ -40,7 +40,11 @@ Gestion des utilisateurs :
    * ```ssh-copy-id -i ~/.ssh/id_rsa.pub utilisateur@ip_du_vps```
 * Windows : étape disponible sur PUTTY
 
-Nous préférons ici utiliser ssh-copy-id afin de copier les clés ssh. Copier/Coller manuellement contient toujours un risque.
+## Installation de docker et docker-compose 
+
+[Docker](https://docs.docker.com/desktop/linux/install/)
+[Docker-compose](https://docs.docker.com/compose/install/)
+
 
 
 # Déploiement des services sur les VPS
