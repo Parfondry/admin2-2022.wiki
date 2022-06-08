@@ -129,6 +129,11 @@ Nos modifications se feront donc dans ce fichier :
 Pour finir, redémarrer le service fail2ban :
 ```/etc/init.d/fail2ban restart```
 
+### Vérifier le bon fonctionnement de votre configuration Fail2Ban
+
+* ```sudo fail2ban-client status sshd``` : permet de voir qui est en prise , combien de tentatives ...
+* ```tail -f /var/log/fail2ban.log``` : les logs de fail2ban pour voir les actions effectuées
+
 ## Pare-feu Linux
 ```Iptables -L``` (liste les règles existantes)
 ## UFW
