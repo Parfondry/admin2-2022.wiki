@@ -53,17 +53,11 @@ Nous préférons ici utiliser ssh-copy-id afin de copier les clés ssh. Copier/C
 ## VPS de Robin
 
 Service déployé : 
- * Mail 
  * Base de données pour le mail
+ * Mail 
+ * VoIP
 
- ### Installation Service Mail + Db Mail
- 
-
-<details>
-
-## Pour la base de données MySQL : 
-
-### Sur le VPS : 
+## Pour la base de données mail (MySQL) : 
 
   * curl -o https://raw.githubusercontent.com/Parfondry/admin2-2022/mail/Mail/ddb/download.sh
   * chmod 777 download.sh
@@ -83,8 +77,6 @@ mail        A   AdresseIpVPS
  * curl -o https://raw.githubusercontent.com/Parfondry/admin2-2022/mail/Mail/download.sh
   * chmod 777 download.sh
   * ./download.sh
-
-</details>
 
 ## VPS Mickaël 
 
