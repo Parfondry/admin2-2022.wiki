@@ -116,7 +116,6 @@ Les étapes ensuite sont simple à suivre, il suffit d'encoder un mot de passe, 
 
 De plus, il est nécessaire de supprimer l'utilisateur debian
 ## Fail2ban
-C'est un système de prévention contre les intrusions dont le but est de bloquer les adresses IP inconnues qui tentent de pénétrer dans notre système. Ce logiciel est essentiel afin de se prémunir contre toute attaque brutale contre nos services.
 
 Installation :
 ```apt-get install fail2ban```
