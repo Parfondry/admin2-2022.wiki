@@ -19,8 +19,10 @@ Accéder au fichier de configuration se SSH :
 nano ```/etc/ssh/sshd_config```
 
 Localiser la ligne PermitRootLogin :
-```# Authentication: 
-PermitRootLogin no``` 
+```
+# Authentication: 
+PermitRootLogin no
+``` 
 Ici il faut remplacer la ligne PermitRootLogin de yes à no.
 
 Enfin, il est nécessaire de redémarrer le service SSH pour que les modifications soient prise en compte :
