@@ -89,15 +89,20 @@ Service déployé
 * curl -o https://raw.githubusercontent.com/Parfondry/admin2-2022/main/DNS/test/download.sh
 * chmod 777 download.sh
 * ./download.sh
-* sudo docker build -t  .
-* docker-compose up -d
+* sudo docker build -t dns .
+* sudo docker run -dit -p 53:53 -p 53:53/udp --name dns dns:latest
+
 
 ## Pour le service intranet :
 * créer un fichier download.sh qui curl tous les fichiers de configs
 * curl -o https://raw.githubusercontent.com/Parfondry/admin2-2022/main/Services%20Internes/download.sh
 * chmod 777 download.sh
 * ./download.sh
-* sudo docker build -t  .
+* sudo docker build -t resolveur_intern .
+* sudo docker build -t soa_intern .
+* sudo docker run -dit -p 53:53 -p 53:53/udp --name soa_intern soa_intern:latest
+* sudo docker build -t posteuserinterne:latest .
+* sudo docker build -t samba .
 
 ## VPS Nathan
 
