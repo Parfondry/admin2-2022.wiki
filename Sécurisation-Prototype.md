@@ -2,7 +2,7 @@
 
 ### Une attaque DDoS :
 
-Une attaque DDoS vise à rendre un serveur, un service ou une infrastructure indisponible. L'attaque DDos  plusieurs variantes : une saturation de la bande passante du serveur pour le rendre injoignable, un épuisement des ressources système de la machine, l'empêchant ainsi de répondre au trafic légitime.
+Une attaque DDoS vise à rendre un serveur, un service ou une infrastructure indisponible. 
 
 **Solution :**
 
@@ -24,8 +24,8 @@ _5. Limitation temporelle des connexions_
 
 ### Attaque sur un port non-utiliser :
 
-Durant la configuration de nos VPS nous utilisons différents services qui nécessitent l'utilisation de ports spécifiques pour leurs utilisations.
-Les ports qui n'ont pas utilités devront être fermés afin d'éviter des attaques sur ces ports non-utiliser.
+Durant la configuration de nos VPS nous utilisons des ports spécifiques selon le service.
+Les ports non utilisés devront être fermés afin d'éviter des attaques via ces ports.
 
 **Solution :**
 
@@ -34,8 +34,8 @@ _2. N'utiliser que les ports nécessaires aux services (exemple dans mon cas DNS
 
 ### Usurpation d'identité  :
 
-L'usurpation d'identité Il est un type de cyberattaque qui emploie de diverses manières la falsification d'identité (spoof).
-C'est pour cela que nous utilisons toute connexion à notre VPS en SSH pour notre confidentialité,intégrité et authentification.
+L'usurpation d'identité Il est un type de cyberattaque qui emploie de diverses manières la falsification d'identité.
+C'est pour cela que nous utilisons toute connexion à notre VPS en SSH pour notre confidentialité, intégrité et authentification.
 
 **Solution :**
 
@@ -62,8 +62,8 @@ _3. Protéger votre clé privée par une passphrase._
 
 ### 4. Consulter régulièrement les logs<br>
 
-Les fichiers journaux d’un serveur  sont des fichiers qui contiennent l’ensemble des événements qui se sont produit au niveau d’un serveur. C’est un historique des requêtes qui ont été adressées au serveur.
-Ceux-ci me permettraient de vérifier : 
+Les fichiers logs d’un serveur sont des fichiers qui contiennent l’ensemble des événements qui se sont produit au niveau d’un serveur. C’est un historique des requêtes qui ont été adressées au serveur.
+Ceux-ci permettraient de vérifier : 
 
 - les essaies intrusions.
 - les attaques DDOS
