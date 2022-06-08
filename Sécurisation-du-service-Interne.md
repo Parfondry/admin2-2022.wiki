@@ -26,6 +26,59 @@
 
 * **Accès aux fichiers/dossiers confidentiels** : Il ne faut pas que les fichiers partagés en interne deviennent accessibles par des personnes non autorisées ou encore mal intentionnées. Les fichiers internes seront partagés sur un serveur SAMBA, un attaquant peut donc tenter d’accéder aux dossiers confidentiels
 
-## Choix des contre-mesures et justification.
+## Contre-mesures contrant les risques identifiés
+
+<ins>Résolveur et SOA interne</ins>
+* Garder le logiciel mise à jour
+* Utilisation de DNSSEC 
+* Limiter l'accès à la zone interne 
+
+<ins>Web interne</ins>
+* Les interfaces web du cloud interne sont accessibles uniquement en HTTPS
+* Les bases de données sont adéquatement sécurisées
+
+<ins>Serveur de fichier</ins>
+* Groupe avec des privilèges d'accès, de lecture et d'écrite de fichiers.
+* Inaccessible de l'extérieur
+
+## Choix des contre-mesures et justification
+
+<ins>Mise en place de DNSsec</ins>
+
+DNSSEC utilise des signatures numériques basées sur la cryptographie à clé publique pour renforcer l'authentification DNS. Avec DNSSEC, les requêtes et les réponses DNS elles-mêmes ne sont pas signées de manière cryptographique, mais les données DNS sont signées par le propriétaire des données.
+
+1. Pour activer DNSSEC, ouvrer le fichier /etc/bind/named.conf.options et ajouter ces deux lignes :
+
+```
+dnssec-enable yes;
+dnssec-validation auto;
+```
+
+2. Générer la clé KSK : 
+```
+dnssec-keygen -a RSAMD5 -f KSK -b 4096 -n ZONE m1-1.ephec-ti.be
+```
+3. Générer la clé ZSK :
+dnssec-keygen -a RSAMD5 -f ZSK -b 4096 -n ZONE m1-1.ephec-ti.be
+
+4. Importer les clés dans le fichier de zone ```named.conf.local``` :
+* $INCLUDE "/etc/bind/keys/l2-7.ephec-ti.be.zsk.key" ;
+* $INCLUDE "/etc/bind/keys/l2-7.ephec-ti.be.ksk.key" ;
+```
+zone “m1-1.ephec-ti.be.” {
+                        ..
+                        key-directory “/etc/bind/keys”;
+                        auto-dnssec maintain;
+                        inline-signing yes;
+};
+```
+5. Utilisation de **RNCD**
+* rndc reload
+* rndc reconfig
+* rndc loadkeys m1-1.ephec-ti.be
+* rndc signing -list m1-1.ephec-ti.be
+
+6. Redemarrer BIND :
+* systemctl restart bind9.service
 
 ## Identification des risques résiduels (non-couverts par des contre-mesures)
