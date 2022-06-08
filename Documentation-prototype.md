@@ -97,7 +97,7 @@ Service déployé
  * VoIP
  * Web
 
-## Pour le service DNS :
+## Pour le service VoIP :
 (Exemple)
 * créer un fichier download.sh qui curl tous les fichiers de configs
 * curl -o https://raw.githubusercontent.com/Parfondry/admin2-2022/voip/VoIP/download.sh
