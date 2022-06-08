@@ -65,11 +65,9 @@ Service déployé :
 
 ### Sur le VPS : 
 
-  * mkdir dbmail && cd dbmail
   * curl -o https://raw.githubusercontent.com/Parfondry/admin2-2022/mail/Mail/ddb/download.sh
   * chmod 777 download.sh
   * ./download.sh
-  * sudo apt-get install mysql-server
   * sudo mysql_secure_installation
   * sudo mysql -u root -p
   * mysql> source \home\user\dbmail\ 
@@ -89,6 +87,13 @@ mail        A   AdresseIpVPS
 </details>
 
 ## VPS Mickaël 
+
+(Exemple)
+* créer un fichier download.sh qui curl tous les fichiers de configs
+* curl -o donwload.sh https://raw.githubusercontent.com/Parfondry/admin2-2022/mail/DNS/download.sh
+* chmod 777 download.sh
+* ./download.sh
+* docker-compose up -d
 
 Service déployé 
  * SOA interne 
