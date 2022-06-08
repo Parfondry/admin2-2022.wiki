@@ -112,6 +112,22 @@ En ce qui concerne la lecture des logs pour le service **Dovecot**, ceux-ci sero
 Dans l'exemple pour **Postfix**, il est possible de lire les logs via la commande **cat**, comme ceci : 
 * ```cat /var/log/mail.log```
 
+* vérifier que les ports soient bien ouvert (voir https://github.com/Parfondry/admin2-2022/wiki/Etat-des-configurations-du-service-Mail#ports-ouvert-sur-le-serveur-mail)
+
+* `sudo netsat -lntpu` -> vérifier que les ports sont bien sur écoute
+
+* `sudo ufw status` -> vérifier que les ports sont bien ajouté dans les règles du firewall
+
+### Tester que la communication avec la db : 
+
+* `sudo postmap -q m1-1.ephec-ti.be mysql:/etc/postfix/mysql-virtual-mailbox-domains.cf`
+
+### Retour en console : 1
+
+* `sudo postmap -q directeur@m1-1.ephec-ti.be mysql:/etc/postfix/mysql-virtual-mailbox-maps.cf`
+
+* `sudo postmap -q robin@m1-1.ephec-ti.be mysql:/etc/postfix/mysql-virtual-alias-maps.cf`
+
 
 ## 4) Erreurs fréquentes
 
