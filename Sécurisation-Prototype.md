@@ -14,7 +14,7 @@ Cette opération est à effectuer régulièrement afin de conserver un système 
 
 ## SSH 
 Afin d’accéder plus facilement aux serveurs respectifs des autres membres du groupe, nous avons laissé le port d'écoute ssh sur le port 22. 
-Nous avons mis en place sur chacun des VPS un accès en ssh et la connexion par mot de passe désactivé.
+Nous avons mis en place sur chacun des VPS un accès en ssh et désactivé la connexion par mot de passe.
 
 1. Générer des clés ssh.
 ```ssh-keygen```
@@ -43,7 +43,6 @@ Certaines tâches ne demandent pas d'avoir tous les privilèges, c'est pourquoi 
 Les étapes ensuite sont simple à suivre, il suffit d'encoder un mot de passe, les rôles et enfin les informations concernant l'utilisateur.
 
 De plus, il est nécessaire de supprimer l'utilisateur debian
-Nous avons également encodé nos clés ssh dans nos VPS
 ## Fail2ban
 C'est un système de prévention contre les intrusions dont le but est de bloquer les adresses IP inconnues qui tentent de pénétrer dans notre système. Ce logiciel est essentiel afin de se prémunir contre toute attaque brutale contre nos services.
 
