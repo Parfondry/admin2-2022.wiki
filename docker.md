@@ -72,3 +72,6 @@ ports:
       - "443:443/tcp"
 ```
 * volumes : mécanisme utilisé par les conteneurs docker pour conserver les données générées.
+
+## Fichier de config
+[docker-dockercompose](https://github.com/Parfondry/admin2-2022/tree/web/Web)
