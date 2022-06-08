@@ -89,9 +89,32 @@ www			IN	A	176.96.231.196;
 ```
 
 ### Le server file avec Samba :
-* le fichier smb.conf
-```
-```
+* le fichier [smb.conf](https://github.com/Parfondry/admin2-2022/blob/main/Services%20Internes/samba/smb.conf)
+
 * Le fichier share.conf
 ```
+[Public Files]
+path = /share/public_files
+force user = smbuser
+force group = smbgroup
+create mask = 0664
+force create mode = 0664
+directory mask = 0775
+force directory mask = 0775
+public = yes
+writable = yes
+
+[Protected Files]
+path = /share/private_files
+force user = smbuser
+force group = smbgroup
+create mask = 0664
+force create mode = 0664
+directory mask = 0775
+force directory mask = 0775
+public = yes
+writable = no
 ```
+
+
+
