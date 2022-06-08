@@ -86,7 +86,7 @@ Service déployé
 ## Pour le service DNS externe :
 
 * créer un fichier download.sh qui curl tous les fichiers de configs
-* curl -o https://raw.githubusercontent.com/Parfondry/admin2-2022/dns/DNS/download.sh
+* curl -o https://raw.githubusercontent.com/Parfondry/admin2-2022/main/DNS/test/download.sh
 * chmod 777 download.sh
 * ./download.sh
 * sudo docker build -t  .
