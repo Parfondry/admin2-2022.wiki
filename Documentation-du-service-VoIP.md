@@ -22,14 +22,44 @@ Ils sont organisés de la manière suivante :
 
 ## Procédure en cas d'ajout d'un nouvel utilisateur
 
-* Dans user.conf
-  * `[numero de poste]username = <name>
-     type = <type>			     
-     host = <type>			
-     dtmfmode = rfc2833		 
-     disallow = all			  
-     allow = ulaw			      
-     secret = <psw>		  
-     context = <context-user>     
-     transfer = yes
-     mailbox = <numero>`
+* Dans [user.conf](https://github.com/Parfondry/admin2-2022/blob/main/VoIP/config/users.conf)
+```
+[numero de poste]
+username = <name>
+type = <type>			     
+host = <type>			
+dtmfmode = rfc2833		 
+disallow = all			  
+allow = ulaw			      
+secret = <psw>		  
+context = <context-user>     
+transfer = yes
+mailbox = <numero>
+```
+
+* Dans [extensions.conf](https://github.com/Parfondry/admin2-2022/blob/main/VoIP/config/extensions.conf)
+```
+[<nom du contexte>]
+exten => [numero],1,Dial(SIP/{EXTEN},20)
+exten => [numero],2,Hangup
+```
+
+* Dans [voicemail.conf](https://github.com/Parfondry/admin2-2022/blob/main/VoIP/config/voicemail.conf)
+```
+<numero> => <MDP>, <nom zone>
+```
+
+Ensuite, relancer asterisk pour que le nouvel utilisateur soit pris en compte.
+
+## Procédure en cas de départ d'un employé
+
+* Dans user.conf : Supprimer les différentes lignes en lien avec le poste de l'utilisateur ayant quitté l'entreprise.
+* Dans voicemail.conf : Supprimer la configuration de la boite vocale de l'utilisateur ayant quitté l'entreprise.
+* Dans extensions.conf : Supprimer les routes en lien avec l'utilisateur ayant quitté l'entreprise.
+
+# Troubleshooting
+
+## Procédures et collecte d'information
+
+En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug : 
+
