@@ -27,7 +27,7 @@
  * [Analyse services internes](https://github.com/Parfondry/admin2-2022/wiki/Analyse-services-internes)
  * [Etat des configurations du services internes](https://github.com/Parfondry/admin2-2022/wiki/Etat-des-configurations-Service-Interne)
  * [Documentation du services internes](https://github.com/Parfondry/admin2-2022/wiki/Documentation-Service-Interne)
- * [Sécurisation du services internes]()
+ * [Sécurisation du services internes](https://github.com/Parfondry/admin2-2022/wiki/S%C3%A9curisation-du-service-Interne)
 
  ## Service VoIP
  * [Analyse service VoIP](https://github.com/Parfondry/admin2-2022/wiki/Analyse-Service-VoIP)
