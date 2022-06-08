@@ -1,7 +1,5 @@
 * Responsable : **Castermane Robin**
 
-## Sécurité service interne
-
 ## Identification des risques
 
 <ins>Résolveur et SOA interne</ins>
