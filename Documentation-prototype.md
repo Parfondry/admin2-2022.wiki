@@ -55,7 +55,6 @@ Nous préférons ici utiliser ssh-copy-id afin de copier les clés ssh. Copier/C
 Service déployé : 
  * Base de données pour le mail
  * Mail 
- * VoIP
 
 ## Pour la base de données mail (MySQL) : 
 
@@ -80,6 +79,11 @@ mail        A   AdresseIpVPS
 
 ## VPS Mickaël 
 
+Service déployé 
+ * SOA interne 
+ * Resolveur
+
+## Pour le service DNS :
 (Exemple)
 * créer un fichier download.sh qui curl tous les fichiers de configs
 * curl -o donwload.sh https://raw.githubusercontent.com/Parfondry/admin2-2022/mail/DNS/download.sh
@@ -87,7 +91,18 @@ mail        A   AdresseIpVPS
 * ./download.sh
 * docker-compose up -d
 
+## VPS Nathan
+
 Service déployé 
- * SOA interne 
- * Resolveur
+ * VoIP
+ * Web
+
+## Pour le service DNS :
+(Exemple)
+* créer un fichier download.sh qui curl tous les fichiers de configs
+* curl -o https://raw.githubusercontent.com/Parfondry/admin2-2022/voip/VoIP/download.sh
+* chmod 777 download.sh
+* ./download.sh
+* sudo docker build..
+* sudo docker run..
 
