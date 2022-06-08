@@ -43,3 +43,32 @@ La plupart de nos images sont directement run via un docker compose, cependant p
 
 * Interagir avec le conteneur : ```docker exec -it web bash```
 
+# Utilisation du service docker-compose
+```
+version: "3"
+
+services:
+  web:
+    image: web:latest
+    container_name: web
+    restart: always
+
+  php:
+    image: php:latest
+    container_name: php
+    restart: always
+    volumes:
+      - ./web/index.php:/usr/share/nginx/html/b2b/index.php
+```
+
+* Dans ce cas la, après avoir build l'image en local ou après l'avoir push sur DockerHub, il suffit de lancer via le docker-compose : 
+   * ```sudo docker-compose up -d```
+   * ```-d``` pour lancer le conteneur en arrière plan
+   * ```sudo docker-compose down``` pour stopper les différents services
+* Nous pouvons également rajouter les ports exposés dans ce fichier : 
+```
+ports:
+      - "80:80/tcp"
+      - "443:443/tcp"
+```
+* volumes : mécanisme utilisé par les conteneurs docker pour conserver les données générées.
