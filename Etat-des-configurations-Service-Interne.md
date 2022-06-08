@@ -88,7 +88,7 @@ b2b			IN	A	176.96.231.196;
 www			IN	A	176.96.231.196;
 ```
 
-### Le server file avec Samba :
+### Samba :
 * Installation du paquet Samba
 ```sudo apt install samba``` 
 
