@@ -72,3 +72,7 @@ En cas de dysfonctionnement, voici les éléments à observer pour trouver des i
 * La perte de paquets : Cette commande permet de voir le nombre de paquet envoyé et reçu ce qui nous donne le taux de perte de paquets lorsque l'on est en appel : `asterisk -rx 'core show channels'`
 
 * Les utilisateurs connecté : Il est possible de voir les utilisateurs connecté en utilisant `asterisk -rx 'sip show peers'`. Un tableau est ensuite renvoyé contenant le poste, l'adresse IP, son état, ...
+
+### Ne fonctionne pas : 
+
+* Voicemail ne fonctionne pas lorsque l'on appel un poste ou personne n'est connecté, l'appel raccroche automatiquement après quelques secondes.
