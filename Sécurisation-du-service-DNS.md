@@ -50,6 +50,15 @@ Ensuite, on modifie la commande `allow-transfer { none; };` dans le fichier **na
 
 Enfin, on ajoute `version "Unknown";` dans le fichier **named.conf.options** ce qui camouflera la version de Bind installée sur le serveur.
 
+### Empêcher les récursions et le transfert de zone (SOA)
+Le serveur ayant le rôle de SOA, il est important d'empêcher le transfert de zone et les requêtes récursives. On évite ainsi d'être attaqué par un grand nombre de requêtes de ce type parfois utilisées pour une attaque ddos afin de crash le serveur DNS. Pour ce faire on modifie les options suivantes dans la configuration:
+
+```
+recursion no;
+allow-transfer { none; };
+```
+=> Dans named.conf.options (tout le service) ou named.conf.local (pour une zone en particulier)
+
 
 Source principale : <a href="https://www.it-connect.fr/securiser-dns-bind9-serveur-unique%ef%bb%bf/">IT Connect</a><br>
 Comprendre le Dnssec : <a href="https://youtu.be/p4cehmHRUmw">Video Dnssec</a><br>
