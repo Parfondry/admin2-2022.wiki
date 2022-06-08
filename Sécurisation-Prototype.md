@@ -107,6 +107,31 @@ PasswordAuthentication no
 5. Redémarrer le service.
 ```sudo service sshd restart```
 
+## Accès root
+
+Nous avons retiré l'accès aux VPS via l'utilisateur root avec les étapes suivantes :
+
+Accéder au fichier de configuration de SSH :
+nano ```/etc/ssh/sshd_config```
+
+Localiser la ligne ```PermitRootLogin``` :
+```
+# Authentication: 
+PermitRootLogin no 
+```
+Ici il faut remplacer la ligne ```PermitRootLogin``` de yes à no.
+
+Enfin, il est nécessaire de redémarrer le service SSH pour que les modifications soient prise en compte :
+```systemctl restart sshd```
+
+ou
+
+```/etc/init.d/ssh restart```
+
+En ce qui concerne l'accès au root, il n'est maintenant plus possible de l'utiliser lors de la première connexion. Cependant, il est nécessaire de lui changer son mot de passe :
+
+```passwd root```
+
 ## Création des utilisateurs avec des droits restreints
 Certaines tâches ne demandent pas d'avoir tous les privilèges, c'est pourquoi il est important qu'elles soient effectuées via un utilisateur standard. Ici dans l'exemple, nous avons ajouté l'utilisateur vvandens à chaque vps :
 
@@ -140,5 +165,6 @@ Pour finir, redémarrer le service fail2ban :
 Permet de garder uniquement les ports ouverts.
 
 Installation : ```sudo apt-get install ufw```
+Démarrage :    ```service ufw start``` ou ```sudo ufw enable```
 
 Ici, prenons l'exemple de notre serveur Web. Nous devons lui permettre la transmission de paquet tcp sur le port 80 : ```sudo ufw allow 80/tcp sudo ufw allow http/tcp```
