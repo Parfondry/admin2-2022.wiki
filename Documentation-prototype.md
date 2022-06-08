@@ -103,6 +103,6 @@ Service déployé
 * curl -o https://raw.githubusercontent.com/Parfondry/admin2-2022/voip/VoIP/download.sh
 * chmod 777 download.sh
 * ./download.sh
-* sudo docker build..
-* sudo docker run..
+* sudo docker build -t voipoim .
+* sudo docker run -itd -p 5060:5060/udp --name=voip voipim
 
