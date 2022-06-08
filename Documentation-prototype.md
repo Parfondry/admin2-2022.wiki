@@ -91,7 +91,7 @@ Service déployé
 * ./download.sh
 * sudo docker build -t dns .
 * sudo docker run -dit -p 53:53 -p 53:53/udp --name dns dns:latest
-
+* sudo docker-compose up -d
 
 ## Pour le service intranet :
 * créer un fichier download.sh qui curl tous les fichiers de configs
@@ -103,6 +103,7 @@ Service déployé
 * sudo docker run -dit -p 53:53 -p 53:53/udp --name soa_intern soa_intern:latest
 * sudo docker build -t posteuserinterne:latest .
 * sudo docker build -t samba .
+* sudo docker-compose up -d
 
 ## VPS Nathan
 
