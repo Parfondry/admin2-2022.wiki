@@ -12,29 +12,27 @@ apt-get upgrade
 
 Cette opération est à effectuer régulièrement afin de conserver un système à jour.
 
-## SSH et accès root
-Afin d’accéder plus facilement aux serveurs respectifs des autres membres du groupe, nous avons laissé le port d'écoute ssh sur le port 22. De plus, nous avons retiré l'accès aux VPS via l'utilisateur root avec les étapes suivantes :
+## SSH 
+Afin d’accéder plus facilement aux serveurs respectifs des autres membres du groupe, nous avons laissé le port d'écoute ssh sur le port 22. 
+Nous avons mis en place sur chacun des VPS un accès en ssh et la connexion par mot de passe désactivé.
 
-Accéder au fichier de configuration se SSH :
-nano ```/etc/ssh/sshd_config```
+1. Générer des clés ssh.
+```ssh-keygen```
 
-Localiser la ligne PermitRootLogin :
+2. Copiez la sur votre vps.
+```ssh-copy-id -i ~/.ssh/id_rsa.pub <user>@<ip user>```
+ou 
+via winscp sous windows en ajoutant la clé publique dans le fichier ```authorized-keys```
+
+3. Connectez vous en ssh sur votre vps.
+``` ssh <user>@<ip>```
+4. Désactiver l'authentification par mot de passe.
+```sudo nano /etc/ssh/sshd_config
+#changer la ligne ci-dessous
+PasswordAuthentication no
 ```
-# Authentication: 
-PermitRootLogin no
-``` 
-Ici il faut remplacer la ligne PermitRootLogin de yes à no.
-
-Enfin, il est nécessaire de redémarrer le service SSH pour que les modifications soient prise en compte :
-```systemctl restart sshd```
-
-ou
-
-```/etc/init.d/ssh restart```
-
-En ce qui concerne l'accès au root, il n'est maintenant plus possible de l'utiliser lors de la première connexion. Cependant, il est nécessaire de lui changer son mot de passe :
-
-```passwd root```
+5. Redémarrer le service.
+```sudo service sshd restart```
 
 ## Création des utilisateurs avec des droits restreints
 Certaines tâches ne demandent pas d'avoir tous les privilèges, c'est pourquoi il est important qu'elles soient effectuées via un utilisateur standard. Ici dans l'exemple, nous avons ajouté l'utilisateur vvandens à chaque vps :
