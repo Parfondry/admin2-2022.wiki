@@ -109,5 +109,3 @@ HTTPS utilise un protocoles pour l'authentification et le cryptage. Il s'agit de
    * Pour bannir les adresses qui tentes des attaques de force brut
 * FireWall/UFW [voir sécurité prototype](https://github.com/Parfondry/admin2-2022/wiki/S%C3%A9curisation-Prototype#ufw)
   * Fermer les ports
-
-## Identification des risques résiduels (non-couverts par des contre-mesures)
