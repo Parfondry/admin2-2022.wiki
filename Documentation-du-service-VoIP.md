@@ -63,3 +63,12 @@ Ensuite, relancer asterisk pour que le nouvel utilisateur soit pris en compte.
 
 En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug : 
 
+* Vérifier le statut du service : `service asterisk status`
+
+* Les logs : Ils sont accessible dans `/var/log/asterisk`
+
+* Les logs des erreurs : Ils sont accessible dans `/var/log/asterisk/cdr-csv`
+
+* La perte de paquets : Cette commande permet de voir le nombre de paquet envoyé et reçu ce qui nous donne le taux de perte de paquets lorsque l'on est en appel : `asterisk -rx 'core show channels'`
+
+* Les utilisateurs connecté : Il est possible de voir les utilisateurs connecté en utilisant `asterisk -rx 'sip show peers'`. Un tableau est ensuite renvoyé contenant le poste, l'adresse IP, son état, ...
