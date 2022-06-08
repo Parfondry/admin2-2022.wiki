@@ -89,6 +89,9 @@ www			IN	A	176.96.231.196;
 ```
 
 ### Le server file avec Samba :
+* Installation du paquet Samba
+```sudo apt install samba``` 
+
 * le fichier [smb.conf](https://github.com/Parfondry/admin2-2022/blob/main/Services%20Internes/samba/smb.conf)
 
 * Le fichier share.conf
