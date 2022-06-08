@@ -103,6 +103,12 @@ b2b			IN	A	176.96.231.196;
 www			IN	A	176.96.231.196;
 ```
 
+## Suppression d'un site web
+
+Un serveur web est défini entre les accolades ```server { ... }```.
+
+Si nous décidons de retirer notre site vitrine par exemple, il suffit simplement de retirer le server qui contient ```server_name wwww.m1-1.ephec-ti.be;```
+
 ## Ajout d'un nouvel utilisateur pour la base de données
 Il ne devrait pas être nécessaire d'ajouter un nouvel utilisateur en DB. Cependant si l'ajout d'un nouveau site web nécessite un nouvel utilisateur avec des droits limités sur certaines tables ou sur un DB alors la démarche est expliquée ci dessous.
 
@@ -128,16 +134,20 @@ Il est important de:
 * vérifier le fichier nginx.conf qui indique les chemins des index
 * observer le code d'erreur retourné pour avoir une information sur l'origine de l'erreur et se diriger vers les bons logs
 
+Procédure de test 1 : Taper la commande "ping [www.m1-1.ephec-ti.be](http://www.m1-1.ephec-ti.be/)" et puis taper la commande "ping [b2b.m1-1.ephec-ti.be](http://b2b.m1-1.ephec-ti.be/)" pour tester la joignabilité du service. Si on n'arrive pas à le joindre l'un mais qu'on sait joindre l'autre: Le problème vient de la configuration du site qu'on arrive pas à joindre sinon, le problème vient d'ailleurs.
+
+Procédure de test 2 : Taper la commande ```netstat -nltpu``` pour voir si le serveur écoute sur le port 80 en TCP. Si il n'écoute pas: Le problème vient du fait que l'écoute sur les ports a été mal configuré pour le serveur Nginx. Normalement dans ```nginx.conf``` le port est mis par défaut à **80**.
+```
+server {
+        listen       80;
+        ..
+       }
+```
+Toujours dans la procédure 2, vérifier avec la commande ```netstat -nltpu``` si un autre service n'occupe pas déjà le port 80/tcp.
+
 # Erreurs fréquentes:
 
-L'erreur la plus courante est l'impossibilité de joindre un site web dans le navigateur. Pour trouver la cause du problème il convient de vérifier si tous les services sont en cours d'exécution via
-```
-sevice --status-all
-```
-On vérifie que Nginx soit démarré et que le service php le soit également pour le site b2b.
-
-Il est ensuite important de vérifier le fichier de configuration (nginx.conf) surtout au niveau des chemins vers les différents fichiers des sites web.
-
-Enfin, il faut s'assurer que le problème n'est pas situé au niveau du DNS avec un mauvais Ressource Record (avec nslookup par exemple) qui empêche de joindre le le site en question.
-
-
+* L'erreur la plus courante est l'impossibilité de joindre un site web dans le navigateur. Pour trouver la cause du problème il convient de vérifier si tous les services sont en cours d'exécution via ```sevice --status-all```.
+* On vérifie que Nginx soit démarré et que le service php le soit également pour le site b2b.
+* S'assurer que le problème n'est pas situé au niveau du DNS avec un mauvais Ressource Record (avec nslookup par exemple) qui empêche de joindre le site en question.
+* Permissions incorrectes sur un fichier de configuration, dans ce cas il est possible que la page demandée ne s'affiche pas.
