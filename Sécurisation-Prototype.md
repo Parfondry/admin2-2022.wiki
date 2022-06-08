@@ -21,13 +21,14 @@ Nous avons mis en place sur chacun des VPS un accès en ssh et la connexion par 
 
 2. Copiez la sur votre vps.
 ```ssh-copy-id -i ~/.ssh/id_rsa.pub <user>@<ip user>```
-ou 
-via winscp sous windows en ajoutant la clé publique dans le fichier ```authorized-keys```
+* ou 
+  via winscp sous windows en ajoutant la clé publique dans le fichier ```authorized-keys```
 
 3. Connectez vous en ssh sur votre vps.
 ``` ssh <user>@<ip>```
 4. Désactiver l'authentification par mot de passe.
-```sudo nano /etc/ssh/sshd_config
+```
+sudo nano /etc/ssh/sshd_config
 #changer la ligne ci-dessous
 PasswordAuthentication no
 ```
