@@ -40,12 +40,12 @@ Gestion des utilisateurs :
    * ```ssh-copy-id -i ~/.ssh/id_rsa.pub utilisateur@ip_du_vps```
 * Windows : étape disponible sur PUTTY
 
+Nous préférons ici utiliser ssh-copy-id afin de copier les clés ssh. Copier/Coller manuellement contient toujours un risque.
+
 ## Installation de docker et docker-compose 
 
 [Docker](https://docs.docker.com/desktop/linux/install/)
 [Docker-compose](https://docs.docker.com/compose/install/)
-
-
 
 # Déploiement des services sur les VPS
 
@@ -56,6 +56,36 @@ Service déployé :
  * Base de données pour le mail
 
  ### Installation Service Mail + Db Mail
+ 
+
+<details>
+
+## Pour la base de données MySQL : 
+
+### Sur le VPS : 
+
+  * mkdir dbmail && cd dbmail
+  * curl -o https://raw.githubusercontent.com/Parfondry/admin2-2022/mail/Mail/ddb/download.sh
+  * chmod 777 download.sh
+  * ./download.sh
+  * sudo apt-get install mysql-server
+  * sudo mysql_secure_installation
+  * sudo mysql -u root -p
+  * mysql> source \home\user\dbmail\ 
+
+## Pour le service Mail :
+
+ * Avoir au préalable indiquer son MX record dans le fichier de zone DNS
+```
+@           MX  10  mail.m1-1.ephec-ti.be.
+mail        A   AdresseIpVPS 
+```
+ * Installer un certificat SSL : ```sudo certbot certonly --standalone```
+ * curl -o https://raw.githubusercontent.com/Parfondry/admin2-2022/mail/Mail/download.sh
+  * chmod 777 download.sh
+  * ./download.sh
+
+</details>
 
 ## VPS Mickaël 
 
