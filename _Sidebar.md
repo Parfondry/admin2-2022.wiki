@@ -41,4 +41,4 @@
  * [Documentation](https://github.com/Parfondry/admin2-2022/wiki/Documentation-prototype)
  * [Sécurisation](https://github.com/Parfondry/admin2-2022/wiki/S%C3%A9curisation-Prototype)
  * [Docker - compétence avancée](https://github.com/Parfondry/admin2-2022/wiki/docker)
- * [Testing manuel - compétence avancée](https://github.com/Parfondry/admin2-2022/wiki/testing_avancee)
+ * [Testing manuel - compétence avancée](https://github.com/Parfondry/admin2-2022/wiki/testing_manuel)
