@@ -1,3 +1,5 @@
+Responsable : **Castermane Robin**
+
 ## Testing manuel du bon fonctionnement du service mail
 
 Plusieurs lignes de commande vont être listées ci-dessous. Si toute les commandes répondent de la même manière que dans cette section, alors le service mail fonctionne correctement. Une dépendance du mauvais fonctionnement de ce service peut également venir d'un autre service, le DNS.
