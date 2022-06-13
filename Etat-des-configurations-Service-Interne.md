@@ -4,6 +4,12 @@
 * ```docker run --name <nom image> -d -p <port> <nom container>``` permet de créer un container baser sur l'image build.
 * ```docker exec -it <nom container> /bin/bash ``` permet d'entrer dans le conteneur et d'accéder au différents fichiers de configuration. 
 
+### L'instalation via docker-compose : 
+
+* Rédiger son docker-compose.yml 
+* Utiliser la commande : ```sudo docker-compose up -d``` (le -d pour faire tourner le container en arrière-plan ).
+* ``` sudo docker-compose down``` pour stop. 
+
 ### Le résolveur :
 * Configurations des options :
 ```
