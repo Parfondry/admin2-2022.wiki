@@ -6,15 +6,31 @@
 
 * Le site dynamique http://b2b.m1-1.ephec-ti.be est accessible.
 
-* Création de la page du site web public : [index.html](https://github.com/Parfondry/admin2-2022/blob/web/Web/vitrine/index.html)
+# Organisation des différents fichiers
 
-* Création de la page du site web b2b : [index.php](https://github.com/Parfondry/admin2-2022/blob/web/Web/b2b/index.php)
+![](https://i.goopics.net/n9ep3v.png)
 
-* Configuration du serveur web : [nginx.conf](https://github.com/Parfondry/admin2-2022/blob/web/Web/nginx.conf)
+Dans le fichier Web, nous retrouvons plusieurs éléments ainsi que 2 fichiers.
 
-## Etat de fonctionnement
+* [b2b/index.php](https://github.com/Parfondry/admin2-2022/blob/web/Web/b2b/index.php) : Page d'accueil du site b2b et liaison à la DB MySQL.
 
-Lorsque tout est configuré et en place, on peut vérifier que tous les services fonctionnent correctement en utilisant la commande : `docker-compose ps`
+* [vitrine/index.html](https://github.com/Parfondry/admin2-2022/blob/web/Web/vitrine/index.html) : Page d'accueil du site web public.
+
+* [nginx.conf](https://github.com/Parfondry/admin2-2022/blob/web/Web/nginx.conf) : Contient les éléments de configuration du service nginx. C'est également ce fichier qu'on pourra modifier si à l'ajout d'un nouveau site ou suppression de l'un des sites actuelles.
+
+# Déploiement du service web
+
+* Un fichier [download.sh](https://github.com/Parfondry/admin2-2022/blob/web/Web/download.sh) a été créé permettant de déployer plus rapidement et plus facilement le service web. Ce fichier contient des curls de tous les fichiers de configs.
+
+* Modifier les permissions pour le fichier download.sh : `chmod 777 download.sh`
+
+* Création de l'image docker : `sudo docker build -t webim .`
+
+* Mettre le docker compose sur un statut actif. Le -d permet de le lancer en arrière plan : `sudo docker-compose up -d`
+
+# Etat de fonctionnement
+
+Lorsque tout est configuré et en place, on peut vérifier que tous les services fonctionnent correctement et sont UP en utilisant la commande : `docker-compose ps`
 
 ## Non terminé : 
 
