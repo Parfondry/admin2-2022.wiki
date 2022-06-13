@@ -1,4 +1,8 @@
 # Etat de fonctionnement
+### L'installation via docker :
+* ```docker build . -t <nom image>``` ou se situe le dockerfile.
+* ```docker run --name <nom image> -d -p <port> <nom container>``` permet de créer un container baser sur l'image build.
+* ```docker exec -it <nom container> /bin/bash ``` permet d'entrer dans le conteneur et d'accéder au différents fichiers de configuration. 
 
 ### Le résolveur :
 * Configurations des options :
