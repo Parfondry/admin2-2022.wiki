@@ -22,6 +22,8 @@ Dans le fichier Web, nous retrouvons plusieurs éléments ainsi que 2 fichiers.
 
 * Un fichier [download.sh](https://github.com/Parfondry/admin2-2022/blob/web/Web/download.sh) a été créé permettant de déployer plus rapidement et plus facilement le service web. Ce fichier contient des curls de tous les fichiers de configs.
 
+* Curl du fichier download.sh : `curl -o https://raw.githubusercontent.com/Parfondry/admin2-2022/web/Web/download.sh`
+
 * Modifier les permissions pour le fichier download.sh : `chmod 777 download.sh`
 
 * Création de l'image docker : `sudo docker build -t webim .`
