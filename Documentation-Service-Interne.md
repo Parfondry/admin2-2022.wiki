@@ -35,6 +35,7 @@ zone "intranet.m1-1.ephec-ti.be" {
 
 * Pour rajouter, supprimer ou modifier un ressource record cela se passe dans ce fichier : ```db.intranet.m1-1.ephec-ti.be.``` qui se trouvent dans ```/etc/bind/```.
 
+```
 $ ORIGIN m1-1.ephec-ti.be.
 $TTL	3600
 @	    IN	    SOA	    ns.intranet.m1-1.ephec-ti.be.   root.m1-1.ephec-ti.be. (
@@ -54,7 +55,7 @@ ns				IN	A	176.96.231.196
 b2b			IN	A	176.96.231.196;
 www			IN	A	176.96.231.196;
 
-resolv			IN     A              176.96.231.195```
+resolv			IN     A              176.96.231.195
 
 ```
 
