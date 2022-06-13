@@ -62,6 +62,8 @@ resolv			IN     A              176.96.231.195
 ## Troubleshooting
 Voir [ici](https://github.com/Parfondry/admin2-2022/wiki/Documentation-du-service-DNS)
 
+La commande ```dig @localhost intranet.m1-1.ephec-ti.be``` peut aussi être utilisé pour le SOA interne et ainsi nous permettre de vérifier l'accessibilité. 
+
 Pour déboguer votre conteneur :
 ```
 docker logs -f <nom_conteneur>
