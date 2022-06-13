@@ -80,7 +80,7 @@ dig +short DNSKEY m1-1.ephec-ti.be
 ```
 Je suis actuellement bloqué à l'étape 4 de l'implémentation par une erreur auquel je n'arrive pas a trouver de solution.
 
-
+![screenshot erreur](https://github.com/Parfondry/admin2-2022/blob/main/Image_wiki/Capture%20d%E2%80%99%C3%A9cran%20error_dnssec.png)
 
 ### Autres configurations de contre-mesures 
 Ensuite, on modifie la commande `allow-transfer { none; };` dans le fichier **named.conf.options**. Cette commande n'autorise pas le transfert des fichiers de zone.
