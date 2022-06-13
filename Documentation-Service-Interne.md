@@ -81,3 +81,5 @@ Vérifier si le port 139 de samba est bien accessible.
 
 ## Erreurs fréquentes
 Voir [ici](https://github.com/Parfondry/admin2-2022/wiki/Documentation-du-service-DNS)
+
+Le service n'étant pas encore implémenté, les éventuelles erreurs n'ont pas encore eu lieu. Celle-ci seront ajoutés au fur et à mesure de l'implémentation.
