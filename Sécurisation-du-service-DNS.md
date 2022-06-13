@@ -46,6 +46,43 @@ L'attaque consiste a attaqués les résolveurs Dns pour saturés l'utilisation d
 
 Tout d'abord, On configure Dnssec pour cela : <a href="https://www.digitalocean.com/community/tutorials/how-to-setup-dnssec-on-an-authoritative-bind-dns-server-2">Configurer Dnssec</a>.
 
+### Etapes Dnssec : 
+
+1. Dans le fichier named.conf.options, rajouter les lignes suivantes : 
+```
+dnssec-enable yes;
+dnssec-validation yes; 
+```
+2. Générer les deux paires de clés, Key Signing Key (KSK) et Zone Signing Key (ZSK) : 
+
+```
+dnssec-keygen -f KSK -a RSASHA256 -b 2048 -n ZONE m1-1.ephec-ti.be
+```
+```
+dnssec-keygen -a RSASHA256 -b 2048 -n ZONE m1-1.ephec-ti.be
+```
+3. Rajouter les lignes suivantes dans votre fichier de zone :  
+```
+$INCLUDE "/etc/bind/m1-1.ephec-ti.be.ksk.key" ;
+$INCLUDE "/etc/bind/m1-1.ephec-ti.be.zsk.key" ;
+```
+4. Signer maintenant votre zone :  
+```
+dnssec-signzone -o m1-1.ephec-ti.be -N INCREMENT -t -k Km1-1.ephec-ti.be.+008+04440.key db.m1-1.ephec-ti.be Km1-1.ephec-ti.be.+008+49735.key
+```
+5. Placer votre fichier .signed dans le dossier ```named.conf.local``` :
+
+```file"/etc/bind/m1-1.ephec-ti.be.signed";```
+
+6. Tester le dnssec (dnssec analyser est un bon outil aussi pour vérifier) : 
+```
+dig +short DNSKEY m1-1.ephec-ti.be
+```
+Je suis actuellement bloqué à l'étape 4 de l'implémentation par une erreur auquel je n'arrive pas a trouver de solution.
+
+
+
+### Autres configurations de contre-mesures 
 Ensuite, on modifie la commande `allow-transfer { none; };` dans le fichier **named.conf.options**. Cette commande n'autorise pas le transfert des fichiers de zone.
 
 Enfin, on ajoute `version "Unknown";` dans le fichier **named.conf.options** ce qui camouflera la version de Bind installée sur le serveur.
