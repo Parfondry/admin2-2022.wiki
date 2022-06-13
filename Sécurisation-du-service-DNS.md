@@ -3,11 +3,11 @@
 ## Identification des risques
 
 * ### Le Spoofing
-Le Spoofing, ou l'usurpation en français, a pour but de rediriger les visiteurs d'un site vers un site tier généralement malicieux. Le pirate utilise soit une faille au niveau du serveur soit une faiblesse du protocole DNS. Le but du pirate est de récupérer le numéro d'identification d'une requête DNS et ensuite utiliser ce numéro pour envoyer une réponse au client et rediriger le client vers son adresse ip.
+Le Spoofing sert à une personnes mal intentionnée de rediriger les visiteurs d'un site vers un autre site souvent malicieux voir dangereux. Le pirate utilise soit une faille au niveau du serveur soit une faiblesse du protocole DNS. Le but du pirate est de récupérer le numéro d'identification d'une requête DNS et ensuite utiliser ce numéro pour envoyer une réponse au client et rediriger le client vers son adresse ip.
 
 
 * ### Le cache poisoning
-Le cache poisoning, ou empoisonnement du cache, consiste à modifier les DNS records d'un serveur pour rediriger le trafic vers le site voulu par le pirate.
+Le cache poisoning consiste à modifier les DNS records d'un serveur pour rediriger le trafic vers le site voulu par le pirate/hacker.
 
 * ### Denial of Service (DoS)
 Le déni de service consiste à inonder un serveur DNS de requête pour le rendre inaccessible aux clients.
