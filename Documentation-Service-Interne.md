@@ -21,6 +21,43 @@ Sert au partage de fichier.
 
 Voir [ici](https://github.com/Parfondry/admin2-2022/wiki/Documentation-du-service-DNS)
 
+Une fois dans le fichier ```/etc/bind```, il vous suffit de vous rendre dans le fichier désiré, voire ici pour les spécifications, pour pouvoir modifier, supprimer et ajouter soit votre site web soit votre nouveau mail. 
+
+* Pour modifier la zone ou en rajouter, il suffit de se rendre dans le fichier : ```named.conf.local``` qui se trouvent dans ```/etc/bind/```.
+  * Pour rajouter une zone, il suffit de copier la structure de l'exemple ci-dessus en changeant le nom de la zone (ici intranet.m1-1.ephec-ti.be) qui est notre zone interne 
+```
+zone "intranet.m1-1.ephec-ti.be" {
+
+	  type master;
+    file "/etc/bind/db.intranet.m1-1.ephec-ti.be";
+};
+```
+
+* Pour rajouter, supprimer ou modifier un ressource record cela se passe dans ce fichier : ```db.intranet.m1-1.ephec-ti.be.``` qui se trouvent dans ```/etc/bind/```.
+
+$ ORIGIN m1-1.ephec-ti.be.
+$TTL	3600
+@	    IN	    SOA	    ns.intranet.m1-1.ephec-ti.be.   root.m1-1.ephec-ti.be. (
+
+		    		    2017060101  ; serial
+                                    86400       ; refesh 
+                                    3600        ; retry 
+                                    3600000     ; expire 
+                                    3600        ; minimun
+
+; name servers - NS record
+@				IN	NS			ns.intranet.m1-1.ephec-ti.be.
+ns				IN	A	176.96.231.196
+
+
+;Serveur Web
+b2b			IN	A	176.96.231.196;
+www			IN	A	176.96.231.196;
+
+resolv			IN     A              176.96.231.195```
+
+```
+
 ## Troubleshooting
 Voir [ici](https://github.com/Parfondry/admin2-2022/wiki/Documentation-du-service-DNS)
 
