@@ -24,6 +24,11 @@ Voir [ici](https://github.com/Parfondry/admin2-2022/wiki/Documentation-du-servic
 ## Troubleshooting
 Voir [ici](https://github.com/Parfondry/admin2-2022/wiki/Documentation-du-service-DNS)
 
+Pour déboguer votre conteneur :
+```
+docker logs -f <nom_conteneur>
+```
+
 ### Tester la connexion au soa interne
 
 ```
