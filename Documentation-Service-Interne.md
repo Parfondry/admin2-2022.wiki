@@ -1,3 +1,5 @@
+Le SOA externe et interne diffèrent par qui peut envoyer et recevoir des requêtes. Le SOA interne ne recevra comme son nom l'indique que des requêtes interne c'est à dire les requêtes venant du réseau locale d'une entreprise, par exemple les employés. Alors que le SOA externe gérera les requêtes venant de l'extérieur (internet) et certaines informations seront public. Cela signifie que la maintenance et le troubleshooting seront globalement les même entre les deux. Vous trouverez ci-dessous les informations qui diffères par rapport au SOA externe.(Les informations du externe se trouvent dans la section relatif) 
+
 ### Organisation des configurations
 
 Les fichiers de configuration du service "Service interne" se trouvent [ici](https://github.com/Parfondry/admin2-2022/tree/main/Services%20Internes)
