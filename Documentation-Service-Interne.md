@@ -94,3 +94,4 @@ Vérifier si le port 139 de samba est bien accessible.
 Voir [ici](https://github.com/Parfondry/admin2-2022/wiki/Documentation-du-service-DNS)
 
 -Port déjà utilisé par un autre service --> stopper le processus en cours sur le dit port 
+- Erreur de configuration des IP.
