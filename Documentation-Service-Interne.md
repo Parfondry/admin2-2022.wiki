@@ -14,11 +14,11 @@ Contient la configuration du resolver situé sur un docker.
 On a les fichiers qui nous permettent de configurer notre zone. 
 Dont le fichier de configuration de la zone [db.intranet.m1-1.ephec-ti.be](https://github.com/Parfondry/admin2-2022/blob/main/Services%20Internes/SOA%20interne/db.intranet.m1-1.ephec-ti.be)
 
-### Dossier samba
+### Dossier [samba](https://github.com/Parfondry/admin2-2022/tree/main/Services%20Internes/samba)
 Sert au partage de fichier.
 
-### Dossier intranet
-Fichiers pour la configuration de l'intranet
+### Dossier [intranet](https://github.com/Parfondry/admin2-2022/tree/main/Services%20Internes/intranet)
+Fichiers pour la configuration de l'intranet.
 
 ## Maintenance
 
