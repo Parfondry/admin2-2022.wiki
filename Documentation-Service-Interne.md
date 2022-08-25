@@ -17,6 +17,9 @@ Dont le fichier de configuration de la zone [db.intranet.m1-1.ephec-ti.be](https
 ### Dossier samba
 Sert au partage de fichier.
 
+### Dossier intranet
+Fichiers pour la configuration de l'intranet
+
 ## Maintenance
 
 Voir [ici](https://github.com/Parfondry/admin2-2022/wiki/Documentation-du-service-DNS)
