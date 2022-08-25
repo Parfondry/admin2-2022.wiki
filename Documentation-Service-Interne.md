@@ -61,6 +61,12 @@ www			IN	A	176.96.231.196;
 resolv			IN     A              176.96.231.195
 
 ```
+### Afin d'ajouter un nouveau service : 
+
+1. Dans le dossier du service nouvellement crée ajouter le ```Dockerfile``` et les fichiers de configurations.
+2. Ajouter le nouveau service dans le docker compose selon la même structure que pour les autres services.
+3. Rajouter le service dans le fichier de zone du Soa interne.
+4. Rajouter aussi le service dans la reverse zone.
 
 ## Troubleshooting
 Voir [ici](https://github.com/Parfondry/admin2-2022/wiki/Documentation-du-service-DNS)
