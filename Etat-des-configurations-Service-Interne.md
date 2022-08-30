@@ -104,6 +104,32 @@ www			IN	A	176.96.231.196;
 
 * le fichier [smb.conf](https://github.com/Parfondry/admin2-2022/blob/main/Services%20Internes/samba/smb.conf). Ce fichier se trouve dans ´´´/etc/samba/smb.conf´´´ et permet de configurer Samba.
 
+La modification du fichier a lieu uniquement ici.
+´´´
+[global]
+
+## Browsing/Identification ###
+
+# Change this to the workgroup/NT-domain name your Samba server will part of
+   workgroup = WORKGROUP
+
+# server string is the equivalent of the NT Description field
+   server string = %h server
+
+#### Networking ####
+
+# The specific set of interfaces / networks to bind to
+# This can be either the interface name or an IP address/netmask;
+# interface names are normally preferred
+   interfaces = 192.168.0.0/16 eth0
+
+# Only bind to the named interfaces and/or networks; you must use the
+# 'interfaces' option above to use this.
+# It is recommended that you enable this feature if your Samba machine is
+# not protected by a firewall or is a firewall itself.  However, this
+# option cannot handle dynamic or non-broadcast interfaces correctly.
+   bind interfaces only = yes
+´´´
 * Le fichier share.conf décrit la politique de partage des fichiers et se trouve dans ´´´/etc/samba/shares.conf´´´
 ```
 [Public Files]
