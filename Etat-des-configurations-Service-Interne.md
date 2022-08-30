@@ -102,8 +102,7 @@ www			IN	A	176.96.231.196;
 * Installation du paquet Samba
 ```sudo apt install samba``` 
 
-* le fichier [smb.conf](https://github.com/Parfondry/admin2-2022/blob/main/Services%20Internes/samba/smb.conf) 
-Ce fichier se trouve dans ´´´/etc/samba/smb.conf´´´ et permet de configurer Samba.
+* le fichier [smb.conf](https://github.com/Parfondry/admin2-2022/blob/main/Services%20Internes/samba/smb.conf). Ce fichier se trouve dans ´´´/etc/samba/smb.conf´´´ et permet de configurer Samba.
 
 * Le fichier share.conf décrit la politique de partage des fichiers et se trouve dans ´´´/etc/samba/shares.conf´´´
 ```
