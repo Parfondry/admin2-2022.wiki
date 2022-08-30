@@ -77,11 +77,19 @@ Pour déboguer votre conteneur :
 ```
 docker logs -f <nom_conteneur>
 ```
-Utilisation de nslookup : 
+## Tester à l’aide de la requête nslookup  
 ```
 nslookup <IP>
 ```
 Cela vous fournira des informations sur l'adresse du serveur DNS et la réponse du A records. 
+
+Exécutez la commande suivante et vérifiez si le serveur DNS est accessible à partir des ordinateurs des utilisateurs.
+```
+nslookup <user name> <IP>
+```
+* Si le programme de résolution renvoie l’adresse IP du client, le serveur n’a aucun problème.
+
+* Si le programme de résolution renvoie une réponse « défaillance du serveur » ou « requête refusée », la zone est probablement suspendue, ou le serveur est probablement surchargé. 
 
 Utilisation de host : 
 ```
