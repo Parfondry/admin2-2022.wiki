@@ -77,7 +77,18 @@ Pour déboguer votre conteneur :
 ```
 docker logs -f <nom_conteneur>
 ```
+Utilisation de nslookup : 
+```
+nslookup <IP>
+```
+Cela vous fournira des informations sur l'adresse du serveur DNS et la réponse du A records. 
 
+Utilisation de host : 
+```
+host <IP>
+```
+Cela vous dira rapidement si le le nom de domaine existe.
+ 
 ### Tester la connexion au soa interne
 
 ```
@@ -88,6 +99,8 @@ Vérifier si le port 139 de samba est bien accessible.
 
 * Dans le conteneur
 ```nmap <ip server>``` 
+
+Globalement la commande ```nmap -p <port>``` vous dira si le port en question est bien ouvert.
 
 
 ## Erreurs fréquentes
