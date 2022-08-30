@@ -77,7 +77,7 @@ Pour déboguer votre conteneur :
 ```
 docker logs -f <nom_conteneur>
 ```
-## Tester à l’aide de la requête nslookup  
+### Tester à l’aide de la requête nslookup  
 ```
 nslookup <IP>
 ```
